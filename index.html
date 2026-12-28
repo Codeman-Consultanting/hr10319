@@ -188,6 +188,11 @@ body.compact .stamp.big{font-size:clamp(15px,2vw,20px)}
 .next li{display:grid;grid-template-columns:14px 1fr;gap:6px}
 .next li::before{content:"";width:8px;height:8px;background:var(--gold);outline:1.5px solid var(--band);margin-top:7px}
 .connects{font-size:14.5px;background:var(--gold-soft);padding:10px 12px;border-left:0;border:1px solid var(--gold-text)}
+.scope{font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;padding:2px 7px;border:1px solid currentColor;white-space:nowrap;opacity:.85}
+.help{background:var(--paper);border:2px solid var(--rule);border-left:8px solid var(--gold);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.help h3{font-family:var(--display);font-weight:900;font-size:22px;text-transform:uppercase;letter-spacing:.02em}
+.help ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px;font-size:14.5px}
+.help .cav{font-size:13.5px;color:var(--muted);border-top:1px solid var(--hair);padding-top:10px}
 details.more{border-top:1px solid var(--hair);padding-top:10px}
 details.more summary{cursor:pointer;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.05em;text-transform:uppercase;color:var(--band);list-style:none;display:inline-flex;gap:8px;align-items:center}
 details.more summary::-webkit-details-marker{display:none}
@@ -219,10 +224,7 @@ footer .tag.read{color:var(--gold);border-color:var(--gold)}
 </style>
 </head>
 <body>
-
-<script type="application/json" id="tracker-data">
-
-</script>
+<script type="application/json" id="tracker-data"></script>
 
 <div class="wrap">
   <div>
@@ -286,10 +288,10 @@ footer .tag.read{color:var(--gold);border-color:var(--gold)}
   </section>
 
   <!-- 3 EEOC & WORKFORCE -->
-  <section class="page" id="workforce" data-title="EEOC &amp; Workforce" hidden>
+  <section class="page" id="workforce" data-title="Related Policies" hidden>
     <div class="page-intro">
-      <h2>EEOC &amp; the federal workforce</h2>
-      <p>Changes to how federal employees file discrimination complaints and to civil-service protections.</p>
+      <h2>Related policies</h2>
+      <p>Other federal workforce rules tied to H.R. 10319: OPM's suitability standards and Schedule Policy/Career. The EEOC complaint-process rule is tracked separately in EEOC Rule Watch.</p>
     </div>
     <div class="lanes" data-lanes="workforce"></div>
   </section>
@@ -301,6 +303,16 @@ footer .tag.read{color:var(--gold);border-color:var(--gold)}
       <p>Lawsuits over the military's gender dysphoria service ban, which uses the same approach as H.R. 10319.</p>
     </div>
     <div class="lanes" data-lanes="courts"></div>
+  </section>
+
+  <!-- 5 RIGHTS -->
+  <section class="page" id="rights" data-title="What&#39;s Being Lost" hidden>
+    <div class="page-intro">
+      <h2>What&#39;s being lost</h2>
+      <p>Healthcare access and other rights for transgender people — what has already changed, who it reaches, and what is still being decided. Federal workers first, then rules that reach everyone, then the states.</p>
+    </div>
+    <div class="lanes" data-lanes="rights"></div>
+    <div class="help" id="rights-help"></div>
   </section>
 
   <!-- 5 ALLIES & SOURCES -->
@@ -421,12 +433,12 @@ function run(D){
     }).join('');
     var st = L.level==='crit'||L.level==='warn' ? 'stamp sm' : stampClass(L.level);
     return '<article class="lane '+L.level+'" id="'+L.id+'">'+
-      '<div class="lane-top"><div><h3>'+esc(L.title)+'</h3><div class="ids">'+esc(L.ids)+'</div></div><span class="'+st+'">'+esc(L.status)+'</span></div>'+
+      '<div class="lane-top"><div><h3>'+esc(L.title)+'</h3><div class="ids">'+esc(L.ids)+'</div></div><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">'+(L.scope?'<span class="scope">'+esc(L.scope)+'</span>':'')+'<span class="'+st+'">'+esc(L.status)+'</span></span></div>'+
       '<div class="lane-body">'+
         '<p class="latest">'+esc(L.latest)+'</p>'+
         '<div class="lane-cols">'+
           '<div><p class="sub">What’s next</p><ul class="next">'+L.next.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>'+
-          '<div><p class="sub">How it connects to H.R. 10319</p><p class="connects">'+esc(L.relevance)+'</p></div>'+
+          '<div><p class="sub">'+esc(L.connectsLabel||'How it connects to H.R. 10319')+'</p><p class="connects">'+esc(L.relevance)+'</p></div>'+
         '</div>'+
         '<details class="more"><summary>Full timeline &amp; sources ('+L.timeline.length+')</summary><div class="inner"><ul class="rows">'+tl+'</ul><div class="srcs">'+links(L.sources)+'</div></div></details>'+
       '</div></article>';
@@ -436,6 +448,14 @@ function run(D){
     box.innerHTML = D.lanes.filter(function(L){return (L.page||'workforce')===page;}).map(laneHTML).join('');
     if(!box.innerHTML) box.hidden = true;
   });
+
+  /* 5 Rights help block */
+  var H = D.rightsHelp;
+  if (H) {
+    $('rights-help').innerHTML = '<h3>'+esc(H.title)+'</h3><ul>'+
+      H.items.map(function(x){return '<li>'+esc(x.text)+(x.url?' — <a href="'+x.url+'" target="_blank" rel="noopener">'+esc(x.label)+'</a>':'')+'</li>';}).join('')+
+      '</ul>'+(H.caveat?'<p class="cav">'+esc(H.caveat)+'</p>':'');
+  } else { $('rights-help').hidden = true; }
 
   /* 5 Allies & sources */
   $('voices').innerHTML = D.voices.map(function(v){

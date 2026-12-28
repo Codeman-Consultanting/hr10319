@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-09-15",
+  "lastVerified": "2026-12-28",
   "congressEnds": "2027-01-03",
   "bill": {
     "number": "H.R. 10319",
@@ -12,12 +12,18 @@
     "cosponsors": [],
     "senateCompanion": null,
     "currentStage": 1,
-    "congressGovUpdated": "2026-09-14",
+    "congressGovUpdated": "2026-09-18",
     "posture": {
       "level": "warn",
       "label": "Monitor — no movement"
     },
     "actions": [
+      {
+        "date": "2026-06-09",
+        "approx": "June 2026",
+        "text": "Before introducing the bill, the sponsor gave up her House seat to run for South Carolina governor and finished last in the June Republican primary, so her House term ends Jan. 3, 2027.",
+        "basis": "reported"
+      },
       {
         "date": "2026-09-08",
         "text": "Introduced in House by Rep. Mace.",
@@ -40,6 +46,10 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10319"
       },
       {
+        "label": "CRS bill summary",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10319/summaries"
+      },
+      {
         "label": "GovInfo bill status XML",
         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10319.xml"
       },
@@ -50,9 +60,13 @@
       {
         "label": "Mace press release",
         "url": "https://mace.house.gov/media/press-releases/rep-nancy-mace-introduces-bill-keep-gender-delusion-out-sensitive-federal"
+      },
+      {
+        "label": "PBS (June 2026) — Mace finishes last in SC governor primary",
+        "url": "https://www.pbs.org/newshour/politics/nancy-maces-political-career-is-up-in-the-air-after-finishing-last-in-south-carolina-primary"
       }
     ],
-    "postureNote": "No movement since the bill was sent to committee on Sept. 8."
+    "postureNote": "Sixteen weeks after referral the bill still has no cosponsors, no Senate companion and no hearing noticed; GovInfo's bill status record, retrieved Dec. 28, is unchanged since Sept. 18, and searches that day found no new action. Both chambers adjourned Dec. 21 (reported) and no further session before the 119th Congress ends Jan. 3, 2027 had been announced as of Dec. 28; Speaker Johnson was reported (Dec. 22) as saying the NDAA will be left to the next Congress, while House Armed Services Chairman Rogers and Rep. Don Bacon called that day for Congress to return after Christmas to pass it. The bill and its sponsor's term both end Jan. 3, 2027. Government funding is settled through March 19, 2027 (stopgap passed Dec. 11 and signed, reported), with no rider on federal fitness or medical standards reported. The FY2027 NDAA failed three House votes (Dec. 10, 15 and 16) and Senate cloture 56–42 on Dec. 20; no language on civilian federal employment was reported in it. Election results reported Nov. 5 show Democrats winning control of both chambers for the 120th Congress."
   },
   "stages": [
     {
@@ -86,24 +100,133 @@
   ],
   "keyDates": [
     {
-      "date": "2026-09-28",
-      "text": "EEOC federal-sector EEO rule — public comments due (Docket EEOC-2026-0067)",
+      "date": "2026-11-02",
+      "text": "Talbott respondents' brief in opposition due at the Supreme Court (No. 26-272) — filed Nov. 2",
       "basis": "confirmed"
-    },
-    {
-      "date": "2026-09-30",
-      "text": "FY2026 ends — watch any stopgap or appropriations text for riders on federal fitness standards",
-      "basis": "read"
     },
     {
       "date": "2026-11-03",
-      "text": "General election — House control for the 120th Congress decided",
+      "text": "General election — Democrats reported to have won control of both the House and Senate for the 120th Congress (AP results, as of Nov. 5)",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-11-03",
+      "text": "Shilling v. United States trial date (W.D. Wash., Tacoma) — vacated Aug. 4 on the parties' stipulation, per the Clearinghouse docket summary; earlier reports of a November trial are superseded",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-11-09",
+      "text": "House returns from its district work period — next votes expected; earliest date for any committee or floor action on H.R. 10319",
       "basis": "confirmed"
     },
     {
-      "date": "2026-11-15",
-      "approx": "Nov 2026",
-      "text": "Shilling v. United States trial scheduled (W.D. Wash.)",
+      "date": "2026-11-09",
+      "text": "FEHB/PSHB Open Season for the 2027 plan year begins (runs to Dec. 14)",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-11-10",
+      "text": "Shilling — second Ninth Circuit oral argument originally set for this date; vacated Nov. 6 and reset for Jan. 5, 2027 (Clearinghouse summary)",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-11-16",
+      "text": "OPM request for information on FEHB plan offerings — comments due (FR doc 2026-18944, 5 CFR 890)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-11-17",
+      "text": "OPM \"Employment in the Excepted Service\" proposed rule — comments due (RIN 3206-AO92; amends 5 CFR parts 213, 302, 317, 359, 362, 432, 550, 731, 920, 930)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-11-24",
+      "text": "Doe v. Kupor — government's opposition to preliminary-injunction and provisional class-certification motions, and cross-motion to dismiss, due (D.D.C.) — filed Nov. 24",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Shilling — original district-court discovery close; extended Nov. 9 to Feb. 28, 2027 (Clearinghouse summary)",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Talbott — district court issues class-certification order and opinion with three subclasses (reported; relation to the June 30 certification unconfirmed)",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Talbott (No. 26-272) — certiorari petition considered at the Supreme Court's private conference; no order on the docket as of the morning of Dec. 7",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Doe v. Kupor — plaintiffs' reply and opposition to cross-motion to dismiss filed (ECF 34, 35)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Supreme Court order list following the Dec. 4 conference — no order on the Talbott petition; on Dec. 7 it was distributed again for the Dec. 11 conference (docket)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "FY2027 continuing resolution (P.L. 119-103) expired at 11:59 p.m. — the Senate passed the House stopgap 82–14 that evening, before the deadline, and the President signed it (reported); it runs to March 19, 2027. No rider on federal fitness or medical standards reported",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Talbott (No. 26-272) — petition before the Supreme Court at its Dec. 11 conference, its second; the Dec. 14 order list took no action on it, and the docket showed no order and no further distribution as of Dec. 17",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "FEHB/PSHB Open Season ends",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Doe v. Kupor — government's reply on cross-motion to dismiss due (briefing closes); not yet visible on the public docket copy as of Dec. 17",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "House Rules Committee met again on the compromise FY2027 NDAA (H.R. 11244) after its rule failed 197–224 on Dec. 10; the second rule failed 212–216 on the House floor Dec. 15",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Goe v. HHS (D.N.H.) — video status conference on the Medicaid/CHIP rule challenge; preliminary-injunction ruling deferred since Nov. 16. Outcome not on the public docket copy as of Dec. 17",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "House rejects the compromise FY2027 NDAA (H.R. 11244) under suspension of the rules, 205–216 — its third failed House vote this month; no further vote announced as of Dec. 17",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Senate fails 56–42 to invoke cloture on its FY2027 NDAA (S. 4784) and adjourns to pro forma sessions until Jan. 3 — no NDAA has passed either chamber in final form",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "House and Senate adjourn without passing an FY2027 NDAA; Speaker Johnson is reported (Dec. 22) as saying it will be left to the 120th Congress, while Chairman Rogers and Rep. Bacon urge a return after Christmas",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Talbott — date a Dec. 15 Army memo filed in the case directs a named plaintiff on leave to return to duty (Military.com, Dec. 21); coverage of the Dec. 26 stay denial says named plaintiffs begin returning to duty this day",
+      "basis": "reported"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Talbott — date by which the Pentagon must begin, in good faith, reinstating separated named plaintiffs who wish to return, per coverage of Judge Reyes's Dec. 26 order (PinkNews; Legal Desire)",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "2027 FEHB/PSHB plan year begins — the gender-transition coverage exclusion carries forward unless a court orders otherwise",
       "basis": "reported"
     },
     {
@@ -114,6 +237,41 @@
     {
       "date": "2027-01-04",
       "text": "Talbott v. United States trial set to begin (D.D.C.)",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "HHS Section 504 final rule takes effect — excludes gender dysphoria not resulting from a physical impairment from \"disability\" for HHS-funded programs (45 CFR part 84)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Shilling — rescheduled Ninth Circuit oral argument (per Clearinghouse summary; not confirmed on the court docket)",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-01-08",
+      "text": "Next Supreme Court conference (reported by Military.com); the Talbott petition had not been distributed for it on the docket copy retrieved Dec. 28",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-01-08",
+      "text": "OPM \"Promoting Employee Accountability\" final rule takes effect (RIN 3206-AO91; 5 CFR parts 412, 432, 715, 752 — performance-based and adverse actions)",
+      "basis": "confirmed"
+    },
+    {
+      "date": "2027-02-02",
+      "text": "AFGE v. OPM — date by which the parties reportedly proposed that OPM file the administrative record, with the case to be decided on summary judgment (Rise Up Solidarity Docket, Dec. 9; not confirmed on the docket)",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-02-28",
+      "text": "Shilling — district-court discovery closes (extended from Nov. 30, 2026)",
+      "basis": "reported"
+    },
+    {
+      "date": "2027-03-19",
+      "text": "Stopgap funding expires for most agencies (passed House Dec. 9 and Senate Dec. 11, 2026; signed, reported) — next government funding deadline, in the 120th Congress",
       "basis": "reported"
     }
   ],
@@ -145,87 +303,144 @@
     },
     {
       "text": "Bill reintroduced in the 120th Congress (after Jan. 3, 2027)",
-      "why": "Resets the clock with a new bill number.",
+      "why": "Resets the clock with a new bill number. The sponsor's House term ends Jan. 3, 2027 (reported), so another member would have to reintroduce it.",
       "hit": false
     }
   ],
   "lanes": [
     {
-      "id": "eeoc-rule",
-      "title": "EEOC federal-sector EEO process rule",
-      "ids": "RIN 3046-AB46 · Docket EEOC-2026-0067 · 29 CFR Part 1614",
-      "level": "crit",
-      "status": "Comment window open",
-      "latest": "Proposed rule published Aug. 28, 2026 after a 2–1 Commission vote on Aug. 26. It would end mandatory pre-complaint counseling, make administrative judge hearings discretionary, and bar administrative class complaints. Comments close Sept. 28.",
+      "id": "opm-suitability",
+      "title": "OPM suitability rules and the union challenge",
+      "ids": "RIN 3206-AO84 · 5 CFR Part 731 · AFGE v. OPM, No. 3:26-cv-08835 (N.D. Cal.)",
+      "level": "warn",
+      "status": "Rules in effect; suit filed",
+      "latest": "OPM's \"Suitability and Fitness\" final rule took effect July 30, 2026. It extends suitability review — previously used mainly for applicants — to current employees, lets OPM direct a removal, and ties suitability to continuous vetting; a companion rule finalized Aug. 3, 2026 narrows Merit Systems Protection Board appeal rights in suitability cases. On Aug. 24, 2026 AFGE, AFSCME, NFFE and IFPTE, with four AFGE locals, sued OPM and Director Scott Kupor in the Northern District of California (No. 3:26-cv-08835, Judge Vince Chhabria), challenging those rules and a performance-appraisal rule under the Administrative Procedure Act and the Civil Service Reform Act. On Dec. 9, 2026 OPM finalized its \"Promoting Employee Accountability\" rule (RIN 3206-AO91; 5 CFR parts 412, 432, 715 and 752), effective Jan. 8, 2027; it streamlines the procedures agencies use for performance-based and adverse actions and limits settlement agreements that remove records of poor performance or misconduct. Its text does not mention gender dysphoria, sets no medical or fitness standard and does not amend part 731. OPM's Sept. 18 excepted-service proposal would amend part 731 itself. The rules remain in effect. No ruling has been located, neither rule is blocked, and the unions have not moved for preliminary relief (reported, Rise Up litigation tracker, Dec. 2); the court docket has not been retrievable, so its status is unverified. AFGE's lawsuit-update page reports the court set an initial case management conference for Dec. 4, 2026. The Rise Up tracker reports the court approved a stipulation on Nov. 4 extending the government's time to answer, and Rise Up's Solidarity Docket (Dec. 9) reports the parties proposed deciding the case on summary judgment after OPM files the administrative record by Feb. 2, 2027 (reported). That item describes the plaintiffs as including NTEU and the challenged rules as including a RIF rule, which does not match the complaint; the discrepancy is unresolved. The comment period on the excepted-service proposal closed Nov. 17; no final rule yet.",
       "timeline": [
         {
-          "date": "2026-01-22",
-          "text": "EEOC votes to rescind 2024 harassment enforcement guidance.",
+          "date": "2026-06-30",
+          "text": "OPM publishes the \"Suitability and Fitness\" final rule (RIN 3206-AO84, 5 CFR Part 731), effective July 30, 2026. The rule text sets no medical or mental-health standard and does not mention gender dysphoria.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-07-30",
+          "text": "The suitability and fitness rule takes effect.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-08-03",
+          "text": "OPM finalizes the companion rule on suitability action appeals, narrowing independent MSPB review.",
           "basis": "reported"
         },
         {
-          "date": "2026-02-26",
-          "text": "EEOC overturns Lusardi v. McHugh restroom-access precedent for federal employees.",
-          "basis": "reported"
-        },
-        {
-          "date": "2026-07-28",
-          "text": "AFGE and two federal employees sue EEOC over an internal freeze on processing federal-sector class complaints.",
+          "date": "2026-08-24",
+          "text": "AFGE, AFSCME, NFFE and IFPTE, with AFGE Locals 1122, 1236, 2110 and 3172, file AFGE v. OPM (No. 3:26-cv-08835, N.D. Cal.) challenging the suitability, suitability-appeals and performance-appraisal rules. Counsel includes Altshuler Berzon and Democracy Forward.",
           "basis": "confirmed"
         },
         {
-          "date": "2026-08-26",
-          "text": "Commission votes 2–1 to advance the proposed rule.",
+          "date": "2026-08-27",
+          "basis": "reported",
+          "text": "AFGE v. OPM: after reassignment to Judge Chhabria, the court sets an initial case management conference for Dec. 4, 2026 (AFGE lawsuit-update page; not confirmed on the docket). Whether it was held, and what schedule followed, was not located as of Dec. 21."
+        },
+        {
+          "date": "2026-09-15",
+          "text": "OPM reopens the comment period on its \"Promoting Employee Accountability\" proposed rule (published July 2, 2026; 5 CFR parts 412, 432, 715, 752) for two weeks, to Sept. 29, 2026, to take comment on newly released OPM data and an outside report. The rule concerns performance management and adverse actions, not medical standards.",
           "basis": "confirmed"
         },
         {
-          "date": "2026-08-28",
-          "text": "Proposed rule published in the Federal Register; 30-day comment period.",
+          "date": "2026-09-18",
+          "text": "OPM publishes the \"Employment in the Excepted Service\" proposed rule (RIN 3206-AO92), which would amend 5 CFR part 731 (suitability and fitness) to add Schedule G appointments to the definition of \"political appointment.\" The proposal adds no medical or mental-health standard and does not mention gender dysphoria. Comments due Nov. 17, 2026.",
           "basis": "confirmed"
+        },
+        {
+          "date": "2026-12-09",
+          "basis": "confirmed",
+          "text": "OPM publishes its \"Promoting Employee Accountability\" final rule (RIN 3206-AO91; FR doc 2026-24985; 5 CFR parts 412, 432, 715, 752), effective Jan. 8, 2027. It streamlines performance-based and adverse-action procedures and restricts settlements that remove records of poor performance or misconduct. The text does not mention gender dysphoria, sets no medical or fitness standard and does not amend part 731."
+        },
+        {
+          "date": "2026-12-09",
+          "basis": "reported",
+          "text": "AFGE v. OPM: Rise Up's Solidarity Docket reports the parties proposed deciding the case on summary judgment after OPM files the administrative record by Feb. 2, 2027, and that none of the rules is blocked; its Dec. 2 tracker reports a Nov. 4 stipulation extending the government's time to answer and no motion for preliminary relief. Not confirmed on the docket; the Dec. 9 item lists NTEU and a RIF rule, which the complaint does not."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Oct. 2–Dec. 28 (26 runs): no ruling located in AFGE v. OPM; the court docket has not been retrievable since Oct. 2, so its status is unverified. OPM rules published in that period — an Oct. 15 FMLA technical rule, three Oct. 19 final rules (administrative leave, senior-professional appraisal, time-in-grade), an Oct. 29 strategic human-capital rule (5 CFR part 250), four Nov. 20 rules (confirming the Oct. 13 effective date of an Aug. 14 direct final rule updating the Civil Service Rules, 5 CFR parts 2–10, RIN 3206-AP19; FLSA claims; claims settlement; FERS present-value factors) and a Dec. 3 FOIA submission update — set no medical or fitness standard, and none amends 5 CFR part 731. Other OPM documents since Nov. 20 are two Nov. 27 information-collection notices; no OPM Federal Register document after Dec. 3 as of Dec. 7. OPM Federal Register documents Dec. 8–14: the Dec. 9 accountability final rule (above), a Dec. 10 withdrawal of an FMLA direct final rule, and information-collection and nondisclosure-certification notices — none sets a medical or fitness standard or amends part 731. OPM notices in the period included a Nov. 12 request to renew the SF 86 \"without change\" (comments due Dec. 14). OPM Federal Register documents Dec. 15–16: a wildland-fire differential-pay correction and two retirement-form information collections — none sets a medical or fitness standard or amends part 731. The excepted-service comment period closed Nov. 17; no final rule — a Dec. 25 Federal Register search for RIN 3206-AO92 returns nothing since Dec. 1, and OPM's only Federal Register documents from Dec. 16 through Dec. 25 are retirement-form information collections, the latest a Dec. 23 notice on FERS death-benefit applications (SF 3104); a Dec. 28 check found no OPM Federal Register document after Dec. 23 and still no final excepted-service rule."
         }
       ],
       "next": [
-        "AFGE / WFP comment filed by Sept. 28",
-        "Comment volume and allied filings on the docket",
-        "Final rule and effective date",
-        "Ruling in AFGE's class-complaint freeze suit"
+        "Whether the court adopts the reported summary-judgment track in AFGE v. OPM (administrative record by Feb. 2, 2027), and what the Dec. 4 case management conference set",
+        "Any preliminary-injunction or summary-judgment ruling in AFGE v. OPM",
+        "Government response to the complaint",
+        "Any challenge to the Dec. 9 \"Promoting Employee Accountability\" final rule before it takes effect Jan. 8, 2027",
+        "Final excepted-service rule (RIN 3206-AO92), including its part 731 amendments",
+        "Whether agencies issue suitability criteria that reference medical or mental-health standards",
+        "How OPM applies the five-business-day removal process in practice"
       ],
-      "relevance": "This rule sets the process a federal employee uses to file a discrimination complaint against their agency, including a complaint about a job decision made under H.R. 10319 if it became law. The proposal would end administrative class complaints.",
+      "relevance": "CRS's summary of H.R. 10319 states that an agency's mental health standards may be established through agency regulation, medical evaluation protocols, or government-wide personnel suitability standards. This lane tracks that third route: OPM's suitability rules at 5 CFR part 731 are the government-wide suitability framework, and the union suit tests their validity. As published, those rules set no medical or mental-health standard and do not mention gender dysphoria, and neither does OPM's Sept. 18 proposal to amend part 731.",
       "sources": [
         {
-          "label": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/28/2026-17641/federal-sector-equal-employment-opportunity"
+          "label": "OPM Suitability and Fitness final rule",
+          "url": "https://www.federalregister.gov/documents/2026/06/30/2026-13154/suitability-and-fitness"
         },
         {
-          "label": "Comment on Regulations.gov",
-          "url": "https://www.regulations.gov/commenton/EEOC-2026-0067-0002"
+          "label": "Complaint — AFGE v. OPM (AFGE)",
+          "url": "https://www.afge.org/globalassets/documents/generalreports/2026/opm-rules--filing-082426.pdf"
         },
         {
-          "label": "AFGE on proposed rule",
-          "url": "https://www.afge.org/article/proposed-overhaul-of-federal-eeo-process-is-bad-for-workers-and-public"
+          "label": "Democracy Forward — unions challenge OPM rules",
+          "url": "https://democracyforward.org/news/press-releases/unions-challenge-trump-administration-rules-governing-federal-employee-performance-evaluations-and-job-suitability-decisions/"
         },
         {
-          "label": "AFGE v. EEOC suit",
-          "url": "https://www.afge.org/publication/afge-and-federal-employees-sue-eeoc-to-reverse-freeze-of-federalsector-class-claims/"
+          "label": "FedSmith — unions sue OPM",
+          "url": "https://www.fedsmith.com/2026/08/26/unions-sue-opm-over-new-suitability-and-performance-appraisal-rules/"
         },
         {
-          "label": "Lusardi reversal (Bloomberg Law)",
-          "url": "https://news.bloomberglaw.com/daily-labor-report/eeoc-overturns-bathroom-ruling-for-transgender-federal-workers"
+          "label": "Docket — AFGE v. OPM (CourtListener)",
+          "url": "https://www.courtlistener.com/docket/74693608/american-federation-of-government-employees-afl-cio-v-united-states/"
         },
         {
-          "label": "Guidance rescission (Duane Morris)",
-          "url": "https://www.duanemorris.com/alerts/eeoc_votes_rescind_workplace_harassment_guidance_0126.html"
+          "label": "CRS summary of H.R. 10319",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/10319/summaries"
+        },
+        {
+          "label": "OPM Promoting Employee Accountability — comment period reopened",
+          "url": "https://www.federalregister.gov/documents/2026/09/15/2026-18943/promoting-employee-accountability"
+        },
+        {
+          "label": "OPM Employment in the Excepted Service (proposed rule)",
+          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service"
+        },
+        {
+          "label": "OPM final rule — Administrative Leave for Workforce Realignment (Oct. 19, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21320/administrative-leave-for-workforce-realignment-and-other-purposes"
+        },
+        {
+          "label": "OPM/OMB final rule — Managing Senior Professional Performance (Oct. 19, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21316/managing-senior-professional-performance"
+        },
+        {
+          "label": "OPM final rule — Promoting Employee Accountability (Dec. 9, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability"
+        },
+        {
+          "label": "AFGE — lawsuit update page",
+          "url": "https://www.afge.org/LAWSUITUPDATE"
+        },
+        {
+          "label": "Rise Up — Solidarity Docket (Dec. 9, 2026)",
+          "url": "https://workerslegaldefense.org/news/k3clyyffemwx8d637hape72cnlggp5"
         }
       ],
-      "page": "workforce"
+      "page": "workforce",
+      "scope": "Federal workers"
     },
     {
       "id": "military-ban",
       "title": "Military gender-dysphoria service ban litigation",
-      "ids": "EO 14183 (Jan. 27, 2025) · Talbott v. United States · Shilling v. United States",
+      "ids": "EO 14183 (Jan. 27, 2025) · Talbott v. United States (No. 26-272) · Shilling v. United States",
       "level": "warn",
-      "status": "Supreme Court petition pending",
-      "latest": "DOJ petitioned the Supreme Court on Aug. 28, 2026 to review Talbott before trial, after a divided D.C. Circuit panel in June kept currently serving transgender troops protected from discharge. The ban on new accessions remains in effect.",
+      "status": "Talbott: stay denied Dec. 26; trial Jan. 4–15",
+      "latest": "Talbott (No. 26-272): the respondents filed their brief in opposition to the government's certiorari petition on Nov. 2, 2026. The government filed its reply Nov. 16, and on Nov. 17 the petition was distributed for the Justices' Dec. 4, 2026 conference (Supreme Court docket). The Justices considered it at their Dec. 4 conference without issuing an order, and on Dec. 7 the petition was distributed again for the Dec. 11 conference (Supreme Court docket). The Court's Dec. 14 order list, the first after that conference, took no action on the petition, and as of Dec. 17 the docket showed no order and no further distribution to a conference (Supreme Court docket; Dec. 14 order list). Separately, on Nov. 17 a divided D.C. Circuit panel (2–1) denied the government's request to stay its June 1 ruling pending Supreme Court review, keeping the currently serving plaintiffs — 27, according to their lawyers — from being separated; it does not reach new enlistees (reported, AP). SCOTUSblog notes the Court generally does not grant review until a petition has been considered at two conferences; the next conference after Dec. 4 is Dec. 11 (reported). Two amicus briefs supporting the petition were filed Oct. 1 (West Virginia and 21 other states; Lt. Gen. Michael T. Flynn (USA-ret.) and allied organizations). The Talbott trial is set for Jan. 4, 2027. On Dec. 3 Judge Ana Reyes issued an order and memorandum opinion certifying a class in Talbott with three subclasses — service members separated or retired under the policy, those placed in involuntary separation proceedings, and applicants turned away from enlisting or commissioning — and appointing O'Melveny & Myers as class counsel (reported, Washington Blade and GSM Global News, Dec. 3). It does not rule on the ban or extend relief beyond the named plaintiffs; a final ruling after trial could reach the class. Sources conflict on timing: NCLR and Military Times reported a class certified June 30, 2026, while the Dec. 3 coverage does not mention that order; the Dec. 3 order may be the written ruling on that grant, but this was not confirmed on the docket. Shilling: the November 2026 trial is not going forward — the district court vacated the dispositive-motion and trial deadlines on Aug. 4, 2026 on the parties' stipulation. According to the Civil Rights Litigation Clearinghouse's case summary (last updated Nov. 23), the Ninth Circuit did not hold the Nov. 10 reargument — on Nov. 6 it vacated that argument, ordered supplemental briefs and reset oral argument for Jan. 5, 2027 — and on Nov. 9 the district court extended discovery from Nov. 30, 2026 to Feb. 28, 2027. These dates come from the Clearinghouse summary and were not confirmed on the court dockets this run; no news coverage of either order was located. The Ninth Circuit appeal was first argued Oct. 20, 2025; no decision has issued. The ban on new accessions remains in effect. Talbott, Dec. 17 (reported): at a hearing, Judge Reyes said her 2025 order blocking the separation of the plaintiffs also bars the Pentagon from requiring them to serve as or present as their sex assigned at birth (ABA Journal, Dec. 18, citing Reuters). Military Times (Dec. 7) reported that the government plans to appeal and asked the court to pause the class ruling while the Supreme Court decides whether to take the case. As of the docket copy retrieved Dec. 24 the Supreme Court docket still ends with the Dec. 7 distribution; no order. Military.com (Dec. 21) reports that the next conference is Jan. 8, 2027; that the bench trial before Judge Reyes is scheduled Jan. 4–15, with plaintiffs presenting first for about a week; that the government has asked the court to exclude Secretary Hegseth's statements, which plaintiffs plan to show on video; and that a Dec. 15 Army memo filed in the case directs a named plaintiff on leave to return to duty Dec. 28 (reported). Navy Times (Dec. 7) reports that Judge Reyes denied the government's request to pause the class ruling pending Supreme Court review, while Military Times' Dec. 7 report described the request without a ruling; not confirmed on the docket. Dec. 26 (reported): in a 17-page memorandum opinion and order (ECF 209), Judge Reyes denied the government's motion (ECF 204) to stay, pending appeal, her injunction as she applied it at the Dec. 17 hearing, rejecting the claim that she had modified it and writing that \"there is nothing to appeal\"; the ruling covers the named plaintiffs only. Coverage reports that named plaintiffs begin returning to duty Dec. 28, that the Pentagon must begin in good faith by Dec. 31 to reinstate separated named plaintiffs who wish to return, and that the judge said notices directing return under birth-sex rules were still going out Dec. 23. The government has a parallel emergency stay motion before a D.C. Circuit panel (Millett, Wilkins, Walker), which set expedited briefing ending Dec. 26; one report gives its number as No. 26-5444 (PinkNews; Legal Desire; Breitbart, Dec. 26–27). No D.C. Circuit ruling on it was located as of Dec. 28. The Supreme Court docket, retrieved Dec. 28, still ends with the Dec. 7 distribution; the petition has not been distributed for the Jan. 8 conference.",
       "timeline": [
         {
           "date": "2025-03-18",
@@ -253,15 +468,84 @@
           "basis": "confirmed"
         },
         {
+          "date": "2026-08-04",
+          "basis": "reported",
+          "text": "Shilling: district court grants the parties' stipulated motion to vacate the dispositive-motion and Nov. 3 trial deadlines; discovery extended to Nov. 30, 2026, with a proposed schedule due within 14 days after it closes (Clearinghouse docket summary; found Nov. 13)."
+        },
+        {
           "date": "2026-08-28",
-          "text": "Talbott: DOJ files Supreme Court petition seeking review before trial.",
-          "basis": "reported"
+          "text": "Talbott: DOJ files its Supreme Court petition seeking review before trial (docket shows filed Aug. 27, docketed Sept. 1 as No. 26-272; first reported Aug. 28).",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-09-25",
+          "text": "Talbott: respondents move (Sept. 24) to extend the time to answer the petition from Oct. 1 to Nov. 2, 2026; the Court grants the extension Sept. 25.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-10-01",
+          "text": "Talbott: amicus brief of the State of West Virginia and 21 other states submitted in support of the petition; a second amicus brief submitted by Lt. Gen. Michael T. Flynn (USA-ret.), America's Future, Citizens United and allied organizations.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-11-02",
+          "basis": "confirmed",
+          "text": "Talbott: respondents (Nicolas Talbott, et al.; counsel of record Jonathan D. Hacker, O'Melveny & Myers) file their brief in opposition to the government's petition."
+        },
+        {
+          "date": "2026-11-06",
+          "basis": "reported",
+          "text": "Shilling: the Ninth Circuit vacates the Nov. 10 reargument, orders supplemental briefs and reschedules oral argument for Jan. 5, 2027; on Nov. 9 the district court extends discovery from Nov. 30, 2026 to Feb. 28, 2027 (Clearinghouse case summary, last updated Nov. 23; found Nov. 30; not confirmed on either court docket)."
+        },
+        {
+          "date": "2026-11-17",
+          "basis": "confirmed",
+          "text": "Talbott: after the government (Solicitor General D. John Sauer) files its reply in support of the petition on Nov. 16, the petition is distributed Nov. 17 for the Supreme Court's conference of Dec. 4, 2026 (docket). SCOTUSblog (Nov. 17) lists it among the high-profile petitions for that conference and notes the Court usually considers a petition at two conferences before granting it (reported)."
+        },
+        {
+          "date": "2026-11-17",
+          "basis": "reported",
+          "text": "Talbott: a divided D.C. Circuit panel (2–1; Judge Robert Wilkins writing, Judge Justin Walker voting to grant) denies the government's request to stay its June 1 decision while the government seeks Supreme Court review, so the Pentagon cannot separate the currently serving plaintiffs; the panel said the government had not shown irreparable harm from retaining them. Plaintiffs' attorneys say 27 service members are covered; the June 1 coverage described six active-duty plaintiffs — the sources do not explain the difference. The order does not cover new enlistees (AP, Nov. 17–18; PinkNews, Nov. 18)."
+        },
+        {
+          "date": "2026-12-03",
+          "basis": "reported",
+          "text": "Talbott: Judge Reyes issues a two-page order and nine-page memorandum opinion certifying a class of transgender service members and applicants, divided into three subclasses (separated or retired under the policy; in involuntary separation proceedings; turned away from enlistment or commissioning), and appoints O'Melveny & Myers class counsel. The order does not reach the merits or extend current relief beyond the 27 named, currently serving plaintiffs. Earlier reports (NCLR, Military Times) describe a class certified June 30; the Dec. 3 coverage does not mention it, and the relationship between the two was not confirmed on the docket (Washington Blade; GSM Global News, Dec. 3)."
+        },
+        {
+          "date": "2026-12-07",
+          "basis": "confirmed",
+          "text": "Talbott: no order issues after the Dec. 4 conference; the petition is distributed Dec. 7 for the Supreme Court's Dec. 11 conference (docket)."
+        },
+        {
+          "date": "2026-12-17",
+          "basis": "reported",
+          "text": "Talbott: at a hearing in Washington, Judge Reyes says her 2025 injunction blocking the expulsion of the plaintiffs also prohibits the Pentagon from requiring them to present as their sex assigned at birth (ABA Journal, Dec. 18, citing Reuters). Separately, Military Times (Dec. 7) reported the government plans to appeal the class ruling and asked the court to pause it pending the Supreme Court's decision on review. Neither was confirmed on the district-court docket."
+        },
+        {
+          "date": "2026-12-21",
+          "basis": "reported",
+          "text": "Talbott: Military.com reports the bench trial is set for Jan. 4–15, 2027; the government has moved to exclude Secretary Hegseth's statements; a Dec. 15 Army memo filed in the case directs a named plaintiff on leave to return to duty Dec. 28; and the Supreme Court's next conference is Jan. 8. Navy Times (Dec. 7) reports Judge Reyes denied the government's request to pause the Dec. 3 class ruling pending Supreme Court review. Neither was confirmed on the district-court docket."
+        },
+        {
+          "date": "2026-12-26",
+          "basis": "reported",
+          "text": "Talbott: Judge Reyes denies the government's motion to stay, pending appeal, her injunction as applied at the Dec. 17 hearing (17-page memorandum opinion and order, ECF 209, denying ECF 204), saying she did not modify it and \"there is nothing to appeal\"; it covers the named plaintiffs only. Named plaintiffs are reported due back on duty Dec. 28, with reinstatement of separated plaintiffs to begin by Dec. 31. A government emergency stay motion is pending in the D.C. Circuit (panel Millett, Wilkins, Walker; No. 26-5444 per Legal Desire). Not confirmed on either docket (PinkNews; Legal Desire, Dec. 26; Breitbart, Dec. 27)."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Sept. 21–Dec. 28 (between the filings listed above): no other Supreme Court docket entries in Talbott; the Dec. 14 order list took no action on the petition, and the docket (retrieved Dec. 28) still ends with the Dec. 7 distribution for the Dec. 11 conference — no distribution for the Jan. 8 conference. Shilling — no Ninth Circuit decision; argument reset for Jan. 5, 2027 and discovery to Feb. 28, 2027 (Clearinghouse summary, re-checked Dec. 28 and still current as of Nov. 23; its docket table shows no entries after March 2025, so these dates remain unconfirmed on the dockets)."
         }
       ],
       "next": [
-        "Supreme Court action on the Talbott petition",
-        "Ninth Circuit decision in Shilling",
-        "Shilling trial (Nov. 2026) and Talbott trial (Jan. 4, 2027)"
+        "Any Supreme Court order on the Talbott petition — none after the Dec. 4 and Dec. 11 conferences; next conference Jan. 8 (reported), with no distribution docketed as of Dec. 28",
+        "Shilling supplemental briefs and the rescheduled Ninth Circuit argument (Jan. 5, 2027)",
+        "Shilling discovery close (now Feb. 28, 2027) and the schedule that follows",
+        "Whether the government appeals the Dec. 3 class order or the Dec. 17 ruling on presentation, and any stay request",
+        "How the Dec. 3 class order shapes relief after trial",
+        "Talbott bench trial (Jan. 4–15, 2027) and the government's motion to exclude Hegseth's statements",
+        "D.C. Circuit ruling on the government's emergency stay motion, and whether named plaintiffs return to duty Dec. 28 and reinstatement begins by Dec. 31 under the Dec. 26 order"
       ],
       "relevance": "The military policy uses the same approach as H.R. 10319: a gender dysphoria diagnosis as the basis for disqualification. These cases are testing whether that approach is lawful.",
       "sources": [
@@ -284,17 +568,70 @@
         {
           "label": "Military Times (class cert.)",
           "url": "https://www.militarytimes.com/news/your-military/2026/07/02/transgender-troops-granted-class-action-lawsuit-against-government/"
+        },
+        {
+          "label": "SCOTUSblog — Talbott petition (No. 26-272)",
+          "url": "https://www.scotusblog.com/2026/08/trump-administration-asks-supreme-court-to-consider-ban-on-transgender-persons-in-the-military/"
+        },
+        {
+          "label": "Supreme Court docket — No. 26-272",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-272.html"
+        },
+        {
+          "label": "Clearinghouse — Shilling v. Trump docket and summary",
+          "url": "https://clearinghouse.net/case/46057/"
+        },
+        {
+          "label": "SCOTUSblog (Nov. 17) — Talbott on the Dec. 4 conference",
+          "url": "https://www.scotusblog.com/2026/11/justices-to-consider-disputes-over-transgender-servicemembers-e-jean-carrolls-jury-award-and-act/"
+        },
+        {
+          "label": "AP via AJC (Nov. 17) — D.C. Circuit denies stay in transgender troops case",
+          "url": "https://www.ajc.com/news/2026/11/divided-appeals-court-blocks-pentagon-from-expelling-several-transgender-troops-from-us-military/"
+        },
+        {
+          "label": "Washington Blade (Dec. 3) — court certifies class in Talbott",
+          "url": "https://www.washingtonblade.com/2026/12/03/federal-court-expands-transgender-troops-challenge-to-military-ban/"
+        },
+        {
+          "label": "GSM Global News (Dec. 3) — Talbott class certified, trial Jan. 4–15",
+          "url": "https://gsmglobalnews.com/article/d20261203-talbottclass1.html"
+        },
+        {
+          "label": "ABA Journal (Dec. 18) — trans troops can't be forced to serve as assigned birth sex",
+          "url": "https://www.abajournal.com/news/article/federal-judge-rules-transgender-troops-cant-be-forced-to-serve-in-their-assigned-birth-sex"
+        },
+        {
+          "label": "Military Times (Dec. 7) — class includes all transgender personnel",
+          "url": "https://www.militarytimes.com/news/2026/12/07/judge-rules-lawsuit-should-include-all-transgender-personnel/"
+        },
+        {
+          "label": "Military.com (Dec. 21) — Talbott trial opens Jan. 4; plaintiffs told to return to duty Dec. 28",
+          "url": "https://www.military.com/trial-over-hegseths-transgender-troop-policy-opens-jan-4-plaintiffs-told-to-return-to-duty-dec-28"
+        },
+        {
+          "label": "Navy Times (Dec. 7) — Reyes denies pause of class ruling",
+          "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/07/judge-rules-lawsuit-should-include-all-transgender-personnel/"
+        },
+        {
+          "label": "PinkNews (Dec. 26) — Reyes refuses to pause order on trans troops",
+          "url": "https://www.thepinknews.com/2026/12/26/trans-military-ban-2026-2/"
+        },
+        {
+          "label": "Legal Desire (Dec. 26) — Reyes denies Pentagon stay (ECF 209)",
+          "url": "https://legaldesire.com/transgender-military-ban-judge-reyes-stay-denied/"
         }
       ],
-      "page": "courts"
+      "page": "courts",
+      "scope": "Military"
     },
     {
       "id": "schedule-pc",
       "title": "Schedule Policy/Career (formerly Schedule F)",
-      "ids": "OPM final rule (Feb. 6, 2026) · EO of June 3, 2026",
+      "ids": "OPM final rule (Feb. 6, 2026) · EO of June 3, 2026 · Excepted-service proposed rule (RIN 3206-AO92)",
       "level": "warn",
-      "status": "In effect; litigation ongoing",
-      "latest": "OPM finalized the rule Feb. 6, 2026, and a June 3 executive order moved positions into the new schedule. AFGE is a plaintiff in challenges; district-court injunctions have been stayed on appeal, so the policy remains in effect.",
+      "status": "In effect; conforming rule comments closed",
+      "latest": "OPM finalized the Schedule Policy/Career rule Feb. 6, 2026, and a June 3 executive order moved positions into the new schedule. AFGE is a plaintiff in challenges; district-court injunctions have been stayed on appeal, so the policy remains in effect. New this period: on Sept. 18, 2026 OPM published a proposed rule, \"Employment in the Excepted Service\" (RIN 3206-AO92), that would conform ten parts of 5 CFR — including parts 213, 302, 317, 359, 362, 432, 550, 731, 920 and 930 — to the existing Schedule E, Schedule Policy/Career and Schedule G schedules, and would authorize Pathways Program conversions into Schedule Policy/Career. OPM says it preserves veterans' preference, compensable-injury restoration and other priority placement rights. The comment period closed Nov. 17, 2026; no final rule yet. Separately, on Nov. 20 OPM confirmed the Oct. 13 effective date of an Aug. 14 direct final rule updating obsolete provisions of the Civil Service Rules (5 CFR parts 2, 3, 5, 6, 9 and 10; RIN 3206-AP19), saying it received no significant adverse comments; the substance of the Aug. 14 rule was not reviewed this run.",
       "timeline": [
         {
           "date": "2025-01-20",
@@ -307,6 +644,11 @@
           "basis": "reported"
         },
         {
+          "date": "2026-02-23",
+          "text": "MSPB repeals its rules for hearing appeals of conversions into Schedule Policy/Career, effective March 9, 2026, saying OPM's rule removed the basis for its jurisdiction.",
+          "basis": "reported"
+        },
+        {
           "date": "2026-03-05",
           "approx": "Early Mar. 2026",
           "text": "Coalition suit (PEER, AFGE, AFSCME, AFL-CIO; Democracy Forward) challenges the order and final rule.",
@@ -316,11 +658,27 @@
           "date": "2026-06-03",
           "text": "EO “Implementing Schedule Policy/Career in the Excepted Service” moves positions into the schedule.",
           "basis": "reported"
+        },
+        {
+          "date": "2026-09-18",
+          "text": "OPM publishes the \"Employment in the Excepted Service\" proposed rule (RIN 3206-AO92), conforming 5 CFR parts 213, 302, 317, 359, 362, 432, 550, 731, 920 and 930 to Schedules E, Policy/Career and G, and authorizing Pathways conversions into Schedule Policy/Career. Comments due Nov. 17, 2026.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-11-20",
+          "basis": "confirmed",
+          "text": "OPM confirms the Oct. 13, 2026 effective date of its Aug. 14 direct final rule \"Updates and Amendments to the Civil Service Rules\" (5 CFR parts 2, 3, 5, 6, 9, 10; RIN 3206-AP19; FR doc 2026-23732), having received no significant adverse comments."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Sept. 28–Dec. 28 (26 runs): no new appellate merits ruling or conversion notice located; the policy remains in effect. Two Oct. 19 OPM final rules (administrative leave for workforce realignment; elimination of time-in-grade) mention Schedule Policy/Career but are not conversions. Excepted-service comment period closed Nov. 17; no final rule as of Dec. 28 (a Federal Register search for RIN 3206-AO92 returns only the Sept. 18 proposal; nothing since Dec. 1). OPM's Dec. 9 \"Promoting Employee Accountability\" final rule (effective Jan. 8, 2027) streamlines adverse-action procedures but is not a conversion."
         }
       ],
       "next": [
+        "Final excepted-service rule (RIN 3206-AO92) after the Nov. 17 comment close, and whether AFGE/WFP filed",
         "Appellate merits ruling in any challenge",
-        "Further agency position conversions",
+        "Further agency position conversions, including Pathways conversions into Schedule Policy/Career",
         "Whether covered safety/security positions are reclassified"
       ],
       "relevance": "Employees moved into Schedule Policy/Career lose the adverse-action appeal rights that normally apply when an agency removes a career employee. Estimates of positions affected vary by source (about 8,000 under the June order; up to 50,000 overall).",
@@ -340,17 +698,30 @@
         {
           "label": "AFGE lawsuit summary",
           "url": "https://www.afge.org/article/summary-of-afge-lawsuits-against-trump--how-litigation-works-2/"
+        },
+        {
+          "label": "OPM Employment in the Excepted Service (proposed rule, Sept. 18, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service"
+        },
+        {
+          "label": "FEDweek — MSPB won't hear Schedule P/C conversion appeals",
+          "url": "https://www.fedweek.com/fedweek/mspb-says-it-will-not-hear-appeals-of-conversions-to-schedule-policy-career/"
+        },
+        {
+          "label": "OPM — Civil Service Rules direct final rule, effective-date confirmation (Nov. 20, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23732/updates-and-amendments-to-the-civil-service-rules"
         }
       ],
-      "page": "workforce"
+      "page": "workforce",
+      "scope": "Federal workers"
     },
     {
       "id": "related",
       "title": "Related bills and executive orders",
       "ids": "EO 14168 · EO 14183 · 119th Congress bills",
-      "level": "quiet",
-      "status": "No new related bill found",
-      "latest": "Congress.gov lists no related bills for H.R. 10319. No other 119th Congress bill applying a diagnosis-based bar to civilian federal positions was found in the Sept. 15 search.",
+      "level": "warn",
+      "status": "No related bill; Congress adjourned without an NDAA",
+      "latest": "Congress.gov still lists no related bills and no Senate companion for H.R. 10319, and the GovInfo bill status record is unchanged since Sept. 18. The House returned Monday, Nov. 9, 2026 for the post-election session. Election results reported Nov. 5 (AP, via Euronews) show Democrats winning control of both chambers for the 120th Congress, which convenes Jan. 3, 2027 — the day H.R. 10319 expires. Two must-pass vehicles were open at the start of the post-election session; funding is now settled through March 19, 2027, leaving the NDAA. The FY2027 NDAA: the House passed its bill July 22, 2026; the Senate has taken no floor action since cloture on the motion to proceed to S. 4784 failed 50–46 on July 14. FY2027 appropriations: the continuing resolution (P.L. 119-103) ran through Dec. 11, 2026, and the House has passed 3 of the 12 bills. On Nov. 16 the Senate Appropriations Committee finished releasing draft text for all 12 FY2027 bills (seven earlier that week, the last five — including Defense, Financial Services and General Government, and Labor-HHS — on Nov. 16). Searches of the Senate drafts for Financial Services and General Government (which covers OPM), Defense, Labor-HHS and Military Construction-VA found no reference to gender dysphoria or transgender status. Leaders had not agreed by Nov. 18 on how to extend funding past Dec. 11; Democrats were reported to be discussing another short-term CR into March or April 2027. Funding (reported): on Dec. 9 the Senate voted 45–50 against advancing Thune's broader year-end package (a stopgap plus the NDAA, a five-year farm bill and a FISA Section 702 extension), and the House passed a stripped-down stopgap 344–74 extending most funding at current levels through March 19, 2027, with new full-year levels for a few programs including military construction, veterans affairs and the legislative branch. On Dec. 11 the Senate passed the House stopgap 82–14, hours before funding expired, and the President signed it (KPBS/NPR; The Hill; ABC News, Dec. 11–12); it funds most agencies through March 19, 2027 and VA, military construction and the legislative branch through the end of September. Coverage reviewed mentions no rider on federal employees, transgender status or gender dysphoria; the enacted text and public-law number were not reviewed this run. NDAA (reported): Armed Services leaders released compromise FY2027 NDAA text on Dec. 8 (about $1.14 trillion; no Iran war limits; the House and Senate posted versions hours apart). It writes into law a bar on males in female DoDEA school sports, a Mace amendment from the House bill; the House bill's TRICARE gender-affirming-care restriction was dropped (Stars and Stripes, Dec. 9). Coverage does not report language on the military service ban, gender dysphoria or civilian federal employment; collective bargaining for Pentagon civilians is reported as an open House–Senate difference (Breaking Defense, Dec. 8). The NDAA was not in the stopgap. On Dec. 10 the House rejected, 197–224, the rule that would have brought up the compromise NDAA (H.R. 11244) together with a three-year FISA Section 702 extension; 14 Republicans joined 210 Democrats (House Clerk roll call 351), and coverage reports Rep. Mace among the Republicans voting no. A second rule failed 212–216 on Dec. 15, and on Dec. 16 leaders brought the compromise NDAA up under suspension of the rules, where it failed 205–216 — short of the two-thirds needed and of a simple majority; as of Dec. 17 House leaders had not announced another vote and no Senate NDAA vote was scheduled (reported: Roll Call, MeriTalk, The Defense Post, Dec. 16–17; the 205–216 tally also appears in Rep. Judy Chu's Dec. 16 release). Later coverage adds that negotiators also dropped a provision restricting transgender military children's access to DoDEA school facilities (reported, Dec. 12). No rider on federal fitness or medical standards has been identified in either vehicle. Separately, HHS finalized a Section 504 rule on Nov. 3 treating gender dysphoria not resulting from a physical impairment as outside the definition of disability for HHS-funded programs; it does not govern federal employment. Senate (Dec. 20): voting on reconsideration at about 3:38 a.m., the Senate failed 56–42 to invoke cloture on the motion to proceed to its FY2027 NDAA (S. 4784), four votes short of 60; five Democratic-caucus senators voted yes (U.S. Senate Daily Press Gallery). The Senate then adjourned and is reported to be holding only pro forma sessions until the 120th Congress convenes Jan. 3, 2027; the House was reported to be returning Dec. 21 for one day of minor bills. Coverage describes the dispute as centering on Iran war limits and reports no language on gender dysphoria or civilian federal employment. Unless an NDAA is enacted by Jan. 3, both chambers' FY2027 NDAA bills expire with this Congress (reported). Dec. 21–22 (reported): both chambers adjourned Dec. 21 without passing an NDAA or full-year appropriations (IAM, Dec. 22). Speaker Johnson was reported as saying the NDAA would be left to the next Congress and not brought up again under his leadership (BizPac Review, Dec. 22, citing The Washington Sun); House Armed Services Chairman Mike Rogers (committee release, Dec. 22) and Rep. Don Bacon called for Congress to return after Christmas to pass it. No session to do so had been announced as of Dec. 28, and the House was reported as not expected to return (Daily Caller, Dec. 22). Coverage reports no language on gender dysphoria or civilian federal employment.",
       "timeline": [
         {
           "date": "2025-01-20",
@@ -361,29 +732,754 @@
           "date": "2025-01-27",
           "text": "EO 14183 (“Prioritizing Military Excellence and Readiness”) — military service ban.",
           "basis": "confirmed"
+        },
+        {
+          "date": "2026-06-30",
+          "text": "OPM publishes the \"Suitability and Fitness\" final rule (RIN 3206-AO84, 5 CFR Part 731), effective July 30, 2026. It lets OPM take suitability actions against current employees and ties them to continuous vetting. The rule text sets no medical or mental-health standard and does not mention gender dysphoria.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-07-14",
+          "text": "Senate cloture on the motion to proceed to its FY2027 NDAA (S. 4784) fails 50–46; no further floor action since.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-07-22",
+          "text": "House passes the FY2027 NDAA. An amendment to codify the military service ban failed 212–217; two amendments by Rep. Mace on TRICARE coverage and DoDEA sports eligibility were adopted. None addresses civilian federal employment.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-09-02",
+          "text": "FY2027 continuing resolution (H.R. 6500, P.L. 119-103) signed, funding the government through Dec. 11, 2026. No rider on federal fitness or medical standards identified in the text.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-09-18",
+          "text": "OPM publishes the \"Employment in the Excepted Service\" proposed rule (RIN 3206-AO92). It would amend 5 CFR part 731 only to treat Schedule G appointees as political appointees for suitability purposes; it adds no medical or mental-health standard and does not mention gender dysphoria. Comments due Nov. 17, 2026.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-11-02",
+          "basis": "read",
+          "text": "Checked Sept. 18–Nov. 2 (13 runs): GovInfo bill status unchanged since Sept. 18 — no cosponsors, no Senate companion, no related bills, no subcommittee referral, no CBO estimate, one text version (IH). No Senate floor action on the FY2027 NDAA since the July 14 cloture vote and no conference text; 3 of 12 FY2027 appropriations bills passed the House; CR runs to Dec. 11 with no rider on federal fitness or medical standards identified. No new bill, executive order or OPM guidance applying a gender-dysphoria bar to civilian federal positions."
+        },
+        {
+          "date": "2026-11-03",
+          "basis": "reported",
+          "text": "General election: AP-based results (Euronews, updated Nov. 5) report that Democrats won control of both the House and the Senate for the 120th Congress, which convenes Jan. 3, 2027. H.R. 10319 would have to be reintroduced in that Congress to remain alive."
+        },
+        {
+          "date": "2026-11-03",
+          "basis": "confirmed",
+          "text": "HHS publishes a final rule under Section 504 of the Rehabilitation Act (45 CFR part 84; RIN 0945-AA27), effective Jan. 4, 2027, stating that the statutory exclusion of \"gender identity disorders not resulting from physical impairments\" from \"disability\" covers \"gender dysphoria not resulting from a physical impairment.\" It applies to recipients of HHS funding, not to federal employment, and does not bar anyone from a position. Details on the What's Being Lost page."
+        },
+        {
+          "date": "2026-11-16",
+          "basis": "confirmed",
+          "text": "Senate Appropriations Committee releases draft text of its final five FY2027 bills (State-Foreign Operations, Defense, Financial Services and General Government, Labor-HHS-Education, Transportation-HUD), completing draft text for all 12; the other seven were released earlier that week (reported). The Senate drafts for FSGG, Defense, Labor-HHS and MilCon-VA contain no reference to gender dysphoria or transgender status (text searched Nov. 23). These are committee drafts, not enacted text."
+        },
+        {
+          "date": "2026-12-03",
+          "basis": "reported",
+          "text": "FY2027 funding: no agreed vehicle as of Dec. 3, and no deal announced as of the morning of Dec. 7. Thune filed cloture Dec. 3 on H.R. 2913 (House-passed Ukraine aid and Russia sanctions bill) as the Senate vehicle; a stopgap into March is the reported direction, with a one-week patch discussed as a fallback; the main dispute is Democrats' push to bar funds for offensive operations against Iran. Whether to attach the NDAA and farm bill is unresolved. Rogers said NDAA text could be unveiled the week of Dec. 7. No transgender, gender-dysphoria or federal-workforce rider reported (Roll Call, Dec. 3; HNGN, Dec. 7)."
+        },
+        {
+          "date": "2026-12-08",
+          "basis": "reported",
+          "text": "FY2027 NDAA: compromise text released Dec. 8 (about $1.14 trillion). It codifies a bar on males in female DoDEA school sports (a Mace amendment); the House bill's TRICARE gender-affirming-care restriction was dropped. No reported language on the military service ban, gender dysphoria or civilian federal employment (Stars and Stripes, Dec. 9; Breaking Defense, Dec. 8)."
+        },
+        {
+          "date": "2026-12-09",
+          "basis": "reported",
+          "text": "FY2027 funding: the Senate votes 45–50 against advancing Thune's year-end package (stopgap plus NDAA, farm bill and FISA 702). The House passes a stripped-down stopgap 344–74 funding most agencies through March 19, 2027; on Dec. 10 Thune sets a Dec. 11 Senate vote on taking it up. No transgender, gender-dysphoria or federal-workforce rider reported (Political.org; GV Wire; Washington Times, Dec. 10)."
+        },
+        {
+          "date": "2026-12-10",
+          "basis": "confirmed",
+          "text": "FY2027 NDAA: the House rejects 197–224 the rule (H. Res. 1691) for considering the compromise NDAA (H.R. 11244) together with a FISA Section 702 extension (House Clerk roll call 351); 14 Republicans join 210 Democrats. Both bills stall; the Rules Committee is reported to meet again Dec. 14 (Political.org; Stars and Stripes, Dec. 10)."
+        },
+        {
+          "date": "2026-12-11",
+          "basis": "reported",
+          "text": "FY2027 funding: the Senate passes the House stopgap 82–14 hours before the midnight deadline, funding most agencies through March 19, 2027; the President signs it (KPBS/NPR; The Hill, Dec. 11; ABC News, Dec. 12). No transgender, gender-dysphoria or federal-workforce rider reported."
+        },
+        {
+          "date": "2026-12-15",
+          "basis": "reported",
+          "text": "FY2027 NDAA: the House rejects a second rule for the compromise NDAA, 212–216, with four Republicans joining all Democrats; the roll call was held open about 49 minutes (Bloomberg Government; Latin Times via Daily Caller; The Defense Post, Dec. 15–16)."
+        },
+        {
+          "date": "2026-12-16",
+          "basis": "reported",
+          "text": "FY2027 NDAA: brought up under suspension of the rules, the compromise NDAA (H.R. 11244) fails 205–216, short of the two-thirds required and of a simple majority — the third failed House vote this month. As of Dec. 17 House leaders had announced no further vote and no Senate NDAA vote was on the floor schedule. No reported language on gender dysphoria or civilian federal employment (Roll Call; MeriTalk; The Defense Post, Dec. 17; Rep. Judy Chu release, Dec. 16)."
+        },
+        {
+          "date": "2026-12-20",
+          "basis": "confirmed",
+          "text": "FY2027 NDAA: on reconsideration, Senate cloture on the motion to proceed to S. 4784 fails 56–42 (60 required); Democratic-caucus senators Fetterman, King, Reed, Shaheen and Whitehouse vote yes; McConnell and Murphy not voting (U.S. Senate Daily Press Gallery, Dec. 20). The Senate adjourns and is reported to meet only in pro forma sessions until Jan. 3, 2027; coverage calls it the first year in 65 without an enacted NDAA, if nothing passes before then (reported: Roll Call; ndaa.ai; Legal Insurrection, Dec. 20). No reported language on gender dysphoria or civilian federal employment."
+        },
+        {
+          "date": "2026-12-22",
+          "basis": "reported",
+          "text": "Congress adjourned Dec. 21 without enacting an FY2027 NDAA (IAM, Dec. 22). Speaker Johnson is reported as saying the NDAA will be left to the 120th Congress and not brought up again under his leadership (BizPac Review, citing The Washington Sun, Dec. 22). House Armed Services Chairman Rogers and Rep. Bacon call for Congress to return after Christmas to pass it (HASC release; Bacon release, Dec. 22). No reported language on gender dysphoria or civilian federal employment."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 6–Dec. 28: GovInfo bill status retrieved Dec. 28, still dated Sept. 18 (12 actions; Congress.gov blocks automated access) — no cosponsors, no Senate companion, no related bills, no subcommittee referral, no CBO estimate, one text version (IH). Dec. 21, Dec. 25 and Dec. 28 searches found no new action on H.R. 10319 and no statement on it from AFGE, NTEU, NFFE, NAGE, GLAD Law, NCLR, Lambda Legal or HRC. Federal Register searches for \"gender dysphoria\" from Dec. 16 through Dec. 28 returned nothing. No return of Congress to pass the NDAA announced as of Dec. 28."
         }
       ],
       "next": [
+        "Enacted stopgap text (funding through March 19, 2027) — confirm no rider on federal fitness or medical standards",
+        "Whether Congress returns before Jan. 3 to pass any NDAA or short-term extension — both chambers adjourned Dec. 21 and the Speaker was reported as leaving the NDAA to the next Congress",
+        "Whether the bill draws a cosponsor or a hearing notice in the final days of the session (Congress ends Jan. 3)",
+        "Whether any member signals reintroduction in the 120th Congress",
         "New bills touching federal fitness-for-duty, medical-record access, or security-clearance standards",
-        "Riders in FY2027 appropriations or NDAA conference text",
-        "OPM or agency guidance on medical standards for covered positions"
+        "OPM or agency guidance adding medical standards to covered positions or suitability criteria"
       ],
       "relevance": "Tracks whether the same policy shows up in another bill, a spending bill, or an agency rule.",
       "sources": [
         {
           "label": "Congress.gov search",
           "url": "https://www.congress.gov/search"
+        },
+        {
+          "label": "CRS FY2027 appropriations status",
+          "url": "https://www.congress.gov/crs-appropriations-status-table"
+        },
+        {
+          "label": "FY2027 NDAA status (CRS IN12704)",
+          "url": "https://www.everycrsreport.com/reports/IN12704.html"
+        },
+        {
+          "label": "House NDAA amendment votes (Equality Caucus)",
+          "url": "https://equality.house.gov/media-center/press-releases/cec-celebrates-defeat-trans-military-ban-amendment-condemns-passage"
+        },
+        {
+          "label": "Appropriations Watch FY2027 (CRFB)",
+          "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027"
+        },
+        {
+          "label": "Senate NDAA cloture vote (CRS IN12704)",
+          "url": "https://www.everycrsreport.com/reports/IN12704.html"
+        },
+        {
+          "label": "OPM Suitability and Fitness final rule",
+          "url": "https://www.federalregister.gov/documents/2026/06/30/2026-13154/suitability-and-fitness"
+        },
+        {
+          "label": "House 2026 calendar / floor schedule (House Press Gallery)",
+          "url": "https://pressgallery.house.gov/schedules/2026-house-calendar"
+        },
+        {
+          "label": "Holland & Knight — year-end deadlines (Oct. 9, 2026)",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/10/beyond-the-midterms-congress-faces-converging-year-end-deadlines"
+        },
+        {
+          "label": "Euronews/AP — 2026 midterm results (updated Nov. 5)",
+          "url": "https://euronews.com/2026/11/03/us-midterm-elections-results-2026-live-updates-in-maps-and-charts"
+        },
+        {
+          "label": "HHS Section 504 final rule (Federal Register, Nov. 3, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial"
+        },
+        {
+          "label": "Senate Appropriations — final five FY2027 bills released (Nov. 16, 2026)",
+          "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-final-five-fy-2027-funding-bills"
+        },
+        {
+          "label": "ASA — FY2027 funding and the Dec. 11 deadline (Nov. 18, 2026)",
+          "url": "https://www.asaonline.com/2026/11/18/government-funding-fy-2027-appropriations-and-december-11-deadline/"
+        },
+        {
+          "label": "EEOC Rule Watch — EEOC federal-sector rule (RIN 3046-AB46), tracked separately",
+          "url": "https://claude.ai/artifact/X8uMw66vgxaCtKMTsKZgqR"
+        },
+        {
+          "label": "Fox 5 DC via Yahoo (Nov. 30, 2026) — Congress returns facing Dec. 11 deadline",
+          "url": "https://www.yahoo.com/news/politics/articles/congress-returns-monday-shutdown-deadline-024044530.html"
+        },
+        {
+          "label": "Roll Call (Dec. 3, 2026) — size and shape of spending package a wild card",
+          "url": "http://www.rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up"
+        },
+        {
+          "label": "HNGN (Dec. 7, 2026) — shutdown deal hinges on Iran war funds",
+          "url": "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
+        },
+        {
+          "label": "NDAA.ai — FY2027 NDAA status (updated Dec. 3, 2026)",
+          "url": "https://ndaa.ai/guides/fy2027-ndaa-status"
+        },
+        {
+          "label": "Stars and Stripes (Dec. 9, 2026) — compromise NDAA keeps DoDEA sports language",
+          "url": "https://www.stripes.com/theaters/europe/2026-12-09/defense-bill-dodea-ban-transgender-sports-23710857.html"
+        },
+        {
+          "label": "Breaking Defense (Dec. 8, 2026) — compromise FY2027 NDAA released",
+          "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+        },
+        {
+          "label": "Political.org (Dec. 10, 2026) — House passes stopgap 344–74; Senate blocks package 45–50",
+          "url": "https://political.org/2026/12/10/house-passes-stopgap-344-74-as-senate-blocks-rival-package-leaving-congress-days-from-a-shutdown/"
+        },
+        {
+          "label": "GV Wire (Dec. 10, 2026) — Senate to vote Friday on House stopgap",
+          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
+        },
+        {
+          "label": "KPBS/NPR (Dec. 11, 2026) — Senate passes stopgap 82–14",
+          "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+        },
+        {
+          "label": "ABC News (Dec. 12, 2026) — President signs funding bill",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        },
+        {
+          "label": "House Clerk — roll call 351 (Dec. 10, 2026), NDAA/FISA rule",
+          "url": "https://clerk.house.gov/Votes/2026351"
+        },
+        {
+          "label": "Political.org (Dec. 10, 2026) — NDAA-FISA rule fails 197–224",
+          "url": "https://political.org/2026/12/10/house-rule-vote-fails-197-224-stalling-defense-bill-and-fisa-section-702-renewal-as-gop-control-winds-down/"
+        },
+        {
+          "label": "Roll Call (Dec. 17, 2026) — NDAA knocked down again in the House",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+        },
+        {
+          "label": "MeriTalk — House rejects FY 2027 NDAA (205–216)",
+          "url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/"
+        },
+        {
+          "label": "The Defense Post (Dec. 16, 2026) — House rejects NDAA rule a second time (212–216)",
+          "url": "https://thedefensepost.com/2026/12/16/us-house-rejects-rule-defense-bill/"
+        },
+        {
+          "label": "U.S. Senate Daily Press Gallery — Dec. 19–20, 2026 floor log (NDAA cloture 56–42)",
+          "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+        },
+        {
+          "label": "Roll Call (Dec. 17) — NDAA knocked down again in the House",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+        },
+        {
+          "label": "Rep. Judy Chu (Dec. 16, 2026) — H.R. 11244 failed 205–216",
+          "url": "https://chu.house.gov/media-center/press-releases/rep-chu-votes-no-final-fy2027-ndaa"
+        },
+        {
+          "label": "House Armed Services — Rogers calls on Congress to return to pass the NDAA (Dec. 22, 2026)",
+          "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6798"
+        },
+        {
+          "label": "IAM (Dec. 22, 2026) — Congress adjourns without passing NDAA",
+          "url": "https://iamovers.org/news/congress-adjourns-without-passing-defense-authorization-or-new-highway-bill/"
+        },
+        {
+          "label": "BizPac Review (Dec. 22, 2026) — Johnson leaves NDAA to next Congress",
+          "url": "https://www.bizpacreview.com/2026/12/22/have-we-seen-last-of-gop-majority-1672335/"
         }
       ],
-      "page": "bill"
+      "page": "bill",
+      "scope": "Congress"
+    },
+    {
+      "id": "fehb",
+      "title": "FEHB gender-transition coverage exclusion",
+      "ids": "OPM carrier directive (Aug. 2025) · Doe v. Kupor, No. 1:26-cv-02723 (D.D.C.) · FEHB plan-offerings RFI (5 CFR 890)",
+      "level": "warn",
+      "status": "Fully briefed; no ruling",
+      "latest": "OPM directed FEHB and PSHB carriers to exclude coverage of certain gender-transition procedures starting with the 2026 plan year (Carrier Letters 2025-01b and 2026-07). Federal employees filed a putative class action, Doe v. Kupor, in the U.S. District Court for the District of Columbia on Aug. 3, 2026 (No. 1:26-cv-02723, Judge Amit P. Mehta), claiming sex discrimination under Title VII and relying on Bostock v. Clayton County. New: plaintiffs filed an amended complaint Nov. 2 adding a sixth plaintiff, and on Nov. 4 two plaintiffs moved for a preliminary injunction and for provisional class certification. After a Nov. 12 scheduling conference, Judge Mehta set the schedule: the government's consolidated opposition to both motions, with a cross-motion to dismiss, was due Nov. 24; plaintiffs' reply and opposition to dismissal is due Dec. 7; and the government's reply on its cross-motion is due Dec. 14 — the last day of Open Season. On Nov. 24 the government filed its consolidated opposition and a cross-motion to dismiss (ECF No. 31). It argues the carrier letters exclude a category of treatment for all enrollees and do not classify by sex or transgender status, relying on United States v. Skrmetti (2025) to argue Bostock does not control; that plaintiffs' delay and compensable out-of-pocket costs defeat irreparable harm; that the court should not certify a class on a \"provisional\" basis; and, if an injunction issues, it asks for a bond and a stay pending appeal. On Dec. 7 plaintiffs filed their reply in support of both motions (ECF 34) and their opposition to the cross-motion to dismiss (ECF 35); on Dec. 8 the court let plaintiffs Coe and Voe file supplemental declarations and let a non-plaintiff declarant proceed under a pseudonym. The government's reply on its cross-motion was due Dec. 14, the last day of Open Season, closing briefing; it was not yet visible on the public docket copy (Clearinghouse, updated Dec. 13, retrieved Dec. 28). No hearing has been set and no ruling has issued; the 2027 plan year, with the exclusion carried forward, begins Jan. 1. A news report (Nov. 8) says the government opposes the injunction and cites a Williams Institute estimate of 39,400–57,800 transgender people enrolled in FEHB and PSHB (reported). For 2027, OPM's March 31, 2026 call letter is reported to carry the exclusion forward and to end coverage for enrollees who were mid-treatment; Open Season for the 2027 plan year is reported to run Nov. 9 to Dec. 14, 2026. Separately, OPM's Sept. 15 request for information on how many FEHB and PSHB plan options carriers may offer (5 CFR 890.201(b)(3)(i)) closed Nov. 16; it did not address the coverage exclusion.",
+      "timeline": [
+        {
+          "date": "2025-08-25",
+          "approx": "Aug. 2025",
+          "text": "OPM directs FEHB and PSHB carriers to drop coverage of certain gender-transition procedures for the 2026 plan year.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-01-01",
+          "text": "Coverage exclusion takes effect for the 2026 plan year.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-03-27",
+          "text": "OPM announces the EEOC upheld its authority to limit coverage of gender-transition procedures. OPM's release is headlined as a court ruling but describes an EEOC decision; the conflict is unresolved.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-03-31",
+          "basis": "reported",
+          "text": "OPM issues its 2027 FEHB/PSHB call letter to carriers. A federal-benefits publication reports it ends coverage of gender-transition surgery and hormone therapy for the 2027 plan year, including for enrollees mid-treatment, while keeping mental health counseling covered. OPM's call letter itself was not reviewed this run."
+        },
+        {
+          "date": "2026-08-03",
+          "text": "Doe v. Kupor filed in the District of Columbia (No. 1:26-cv-02723) by five federal employees seeking class certification and an order blocking the exclusion. Counsel: Human Rights Campaign Foundation, Correia & Puth, Cohen Milstein Sellers & Toll.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-09-02",
+          "text": "Summonses issued to OPM Director Scott Kupor and the United States.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "OPM publishes a request for information on optimizing FEHB and PSHB plan offerings (5 CFR part 890); comments due Nov. 16, 2026. It asks about the number and distribution of plan options and does not address the gender-transition coverage exclusion.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-11-02",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: plaintiffs file an amended complaint adding a sixth plaintiff (Vanessa Voe); the court lets her proceed under a pseudonym Nov. 3. Government counsel enters an appearance Nov. 3. (Earlier, on Oct. 26, the court vacated the default class-certification deadline pending a scheduling conference.)"
+        },
+        {
+          "date": "2026-11-04",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: plaintiffs Charlotte Coe and Vanessa Voe move for a preliminary injunction and for provisional class certification and appointment of class counsel. The challenged policy is identified as OPM FEHB Program Carrier Letters 2025-01b and 2026-07."
+        },
+        {
+          "date": "2026-11-06",
+          "basis": "read",
+          "text": "Checked Sept. 25–Nov. 6 (10 runs): no ruling located on class certification or preliminary relief in Doe v. Kupor; an Oct. 2 docket check showed no government response yet, and the court docket could not be retrieved after that. The filings below were found Nov. 9 on the Civil Rights Litigation Clearinghouse's copy of the docket."
+        },
+        {
+          "date": "2026-11-06",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: on Judge Mehta's Nov. 5 order, the parties file a joint proposed briefing schedule for the preliminary-injunction and provisional class-certification motions. The proposed dates were not visible in the docket text; no order adopting a schedule yet."
+        },
+        {
+          "date": "2026-11-12",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: scheduling conference held before Judge Mehta (remote). Minute order sets briefing: (1) government's consolidated opposition to the preliminary-injunction and provisional class-certification motions and cross-motion to dismiss due Nov. 24, 2026; (2) plaintiffs' consolidated reply and opposition to the cross-motion due Dec. 7; (3) government's reply on the cross-motion due Dec. 14. Also Nov. 9: an additional plaintiffs' attorney entered an appearance."
+        },
+        {
+          "date": "2026-11-24",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: government files its consolidated opposition to the preliminary-injunction and provisional class-certification motions with a Rule 12(b)(6) cross-motion to dismiss (ECF No. 31). Main arguments: the exclusion does not classify by sex or transgender status (citing Skrmetti); no plausible animus; no irreparable harm given delay and compensable costs; no provisional class; any injunction should carry a bond and be stayed pending appeal."
+        },
+        {
+          "date": "2026-12-07",
+          "basis": "confirmed",
+          "text": "Doe v. Kupor: plaintiffs file their consolidated reply in support of the preliminary-injunction and provisional class-certification motions (ECF 34) and their response to the cross-motion to dismiss (ECF 35), with a motion to file supplemental declarations; on Dec. 8 Judge Mehta grants leave for the supplemental declarations (ECF 37) and lets a non-plaintiff declarant proceed under a pseudonym (Clearinghouse docket copy, updated Dec. 13)."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 27–Dec. 28: no hearing set and no ruling located (Clearinghouse docket copy still updated Dec. 13, retrieved Dec. 28; latest entries Dec. 8, including the plaintiffs' supplemental declarations, ECF 37); the government's Dec. 14 reply is not yet visible there, and no news report of a ruling was located. The 2027 plan year starts Jan. 1 with the exclusion in place unless the court acts. Nothing from OPM on the exclusion in the Federal Register since Dec. 16."
+        }
+      ],
+      "next": [
+        "A hearing date, or a ruling on the preliminary-injunction, provisional class-certification and dismissal motions",
+        "The government's Dec. 14 reply on the cross-motion appearing on the docket",
+        "Whether the court holds a hearing or rules before the 2027 plan year starts Jan. 1",
+        "2027 plan brochures and how they word the exclusion"
+      ],
+      "relevance": "Reaches federal employees, retirees and covered family members enrolled in an FEHB or PSHB plan. The exclusion is set by OPM's direction to carriers rather than by any individual plan, so switching plans during Open Season does not avoid it. H.R. 10319 concerns job and certification eligibility, not health coverage; the two are separate policies.",
+      "sources": [
+        {
+          "label": "JURIST — suit filed",
+          "url": "https://www.jurist.org/news/2026/08/federal-workers-file-class-action-lawsuit-over-transgender-health-coverage-ban/"
+        },
+        {
+          "label": "HRC — FEHB class action",
+          "url": "https://www.hrc.org/fehb-class-action"
+        },
+        {
+          "label": "OPM release (Mar. 2026)",
+          "url": "https://www.opm.gov/news/news-releases/court-backs-opm-policy-funding-gender-transition/"
+        },
+        {
+          "label": "NARFE — OPM 2026 FEHB change",
+          "url": "https://www.narfe.org/blog/2025/08/26/opm-announces-end-of-gender-affirming-care-coverage-in-fehb-for-2026/"
+        },
+        {
+          "label": "Government Executive",
+          "url": "https://www.govexec.com/pay-benefits/2025/08/coverage-gender-affirming-care-will-be-eliminated-fehb-plans-2026/407553/"
+        },
+        {
+          "label": "Docket — Doe v. Kupor (CourtListener)",
+          "url": "https://www.courtlistener.com/docket/73709970/doe-v-kupor/"
+        },
+        {
+          "label": "OPM FEHB plan-offerings RFI (Sept. 15, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/09/15/2026-18944/federal-employees-health-benefits-program-optimizing-fehb-plan-offerings"
+        },
+        {
+          "label": "Georgetown O'Neill Institute — Doe v. Kupor tracker",
+          "url": "https://litigationtracker.law.georgetown.edu/?p=27406"
+        },
+        {
+          "label": "FedTools — FEHB 2027 call letter (updated Oct. 29, 2026)",
+          "url": "https://www.fedtools.com/blog/fehb-2027-changes-opm-call-letter"
+        },
+        {
+          "label": "Docket — Doe v. Kupor (Civil Rights Litigation Clearinghouse)",
+          "url": "https://clearinghouse.net/case/48383/"
+        },
+        {
+          "label": "JRL Charts (Nov. 8) — federal workers seek injunction",
+          "url": "https://jrlcharts.com/2026/11/08/federal-workers-take-trump-healthcare-ban-to-court-as-2027-benefits-deadline-looms/"
+        },
+        {
+          "label": "Georgetown litigation tracker — Doe v. Kupor (filings)",
+          "url": "https://litigationtracker.law.georgetown.edu/litigation/doe-et-al-v-kupor/"
+        }
+      ],
+      "page": "rights",
+      "scope": "Federal workers",
+      "connectsLabel": "Who it reaches"
+    },
+    {
+      "id": "va-care",
+      "title": "VA care for transgender veterans",
+      "ids": "VHA Directive 1341(4), rescinded · announced Mar. 17, 2025",
+      "level": "warn",
+      "status": "In effect",
+      "scope": "Veterans",
+      "connectsLabel": "Who it reaches",
+      "latest": "VA announced on March 17, 2025 that, effective immediately, it would not offer cross-sex hormone therapy to veterans with a current or past gender dysphoria diagnosis, with two exceptions: veterans already receiving that care from VA, and veterans who received hormones from the military at separation and are eligible for VA care. VA said it would not provide any other medical or surgical therapy for gender dysphoria. VHA Directive 1341(4) was rescinded; services listed under it included voice and communication training and prosthetics such as chest binders and breast forms. VA said it has never offered gender-affirming surgery, and that comprehensive care including mental health care is unaffected. Headlines described a phase-out, but VA's own notice says the change was effective immediately with no transition period stated. One individual challenge, C.M. v. Collins (Court of Appeals for Veterans Claims, 2025), ended after VA restored a veteran's hormone therapy and said she was eligible to continue; it did not rule on the rescission. No later rescission, directive, rule or court order was located on this run.",
+      "timeline": [
+        {
+          "date": "2025-03-17",
+          "text": "VA press release: effective immediately, no cross-sex hormone therapy for veterans with a gender dysphoria diagnosis except for those already receiving it from VA or who received it from the military at separation; no other medical or surgical therapy for gender dysphoria. VHA Directive 1341(4) rescinded.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2025-03-17",
+          "text": "News coverage reports an internal memo from the Acting Under Secretary for Health and describes the change as ending all transgender-related care — broader than VA's own notice, which preserves comprehensive and mental health care.",
+          "basis": "reported"
+        },
+        {
+          "date": "2025-06-09",
+          "basis": "reported",
+          "text": "C.M. v. Collins (U.S. Court of Appeals for Veterans Claims, No. 25-4924): a transgender veteran represented by Yale Law School's Veterans Legal Services Clinic petitions after VA denies hormone-therapy refills. VA restores her medication June 13, tells the court June 23 that she is eligible to continue therapy, and the parties jointly dismiss the case. It resolved one veteran's access and did not reach the rescission itself (Clearinghouse; Yale Law School)."
+        },
+        {
+          "date": "2026-12-14",
+          "basis": "reported",
+          "text": "LGBTQ Nation (Dec. 14) reports that the full-year FY2027 military construction and VA appropriation enacted with the stopgap (H.R. 1520, per the report) omits a rider, carried in House bills drafted in 2023–2025, that would have barred VA funds for surgical procedures or hormone therapies for gender-affirming care. VA's March 2025 policy remains in effect; the enacted text was not reviewed this run."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 4–Dec. 28: no later VA directive, rescission, rule or court order located. VA said in 2025 it would undertake rulemaking to revise the medical benefits package; no such rule was located. No Federal Register document mentioning gender dysphoria since Nov. 1 (searched through Dec. 28)."
+        }
+      ],
+      "next": [
+        "Any VA rulemaking revising the medical benefits package",
+        "Whether veterans covered by the two exceptions keep access, and for how long",
+        "Any litigation or congressional action on the rescission"
+      ],
+      "relevance": "Reaches transgender veterans enrolled in VA health care. It also reaches the AFGE bargaining unit at VA, whose clinical staff administer the change and field it from patients.",
+      "sources": [
+        {
+          "label": "VA bulletin — phase out treatment for gender dysphoria",
+          "url": "https://content.govdelivery.com/accounts/USVA/bulletins/3d74dc2"
+        },
+        {
+          "label": "Military Times (Mar. 17, 2025)",
+          "url": "https://www.marinecorpstimes.com/veterans/2025/03/17/va-leaders-roll-back-policy-ensuring-medical-care-for-transgender-vets/"
+        },
+        {
+          "label": "VHA publications",
+          "url": "https://www.va.gov/vhapublications/"
+        },
+        {
+          "label": "Clearinghouse — C.M. v. Collins (CAVC No. 25-4924)",
+          "url": "https://clearinghouse.net/case/46802/"
+        },
+        {
+          "label": "Yale Law School — VA to resume coverage in clinic case (June 27, 2025)",
+          "url": "https://law.yale.edu/yls-today/news/va-resume-health-care-coverage-transgender-veteran-clinic-case"
+        }
+      ],
+      "page": "rights"
+    },
+    {
+      "id": "section-1557",
+      "title": "Healthcare nondiscrimination (ACA Section 1557)",
+      "ids": "Tennessee v. Kennedy (S.D. Miss.) · 2024 HHS final rule, partly vacated · HHS Section 504 rule, 45 CFR part 84 (Nov. 3, 2026)",
+      "level": "warn",
+      "status": "Gender-identity provisions vacated",
+      "scope": "Nationwide",
+      "connectsLabel": "Who it reaches",
+      "latest": "A federal court in the Southern District of Mississippi entered final judgment in Tennessee v. Kennedy on October 22, 2025, voiding the 2024 HHS nondiscrimination rule to the extent it defined sex discrimination to include gender identity. HHS's Office for Civil Rights issued a public notice on June 1, 2026 saying it cannot and will not investigate or enforce the vacated gender-identity provisions. OCR says the rule's protections based on race, color, national origin, age and disability remain in effect, along with aspects of sex discrimination the order did not reach. HHS's notice does not identify which CFR sections were vacated, so the precise scope is not established by that notice alone. Separately, on Nov. 3, 2026 HHS published a final rule under Section 504 of the Rehabilitation Act, effective Jan. 4, 2027, stating that gender dysphoria not resulting from a physical impairment falls within the statute's exclusion from the definition of disability for programs receiving HHS funding. The National Women's Law Center has publicly opposed it.",
+      "timeline": [
+        {
+          "date": "2024-05-06",
+          "approx": "May 2024",
+          "text": "HHS publishes the Section 1557 final rule, “Nondiscrimination in Health Programs and Activities,” reading sex discrimination to include gender identity.",
+          "basis": "reported"
+        },
+        {
+          "date": "2025-10-22",
+          "text": "Final judgment in Tennessee v. Kennedy (S.D. Miss.) vacates the rule to the extent it expanded the definition of sex discrimination to include gender identity.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-06-01",
+          "text": "HHS Office for Civil Rights issues a public notice to covered entities confirming the partial vacatur and saying it will not enforce the vacated provisions.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-11-03",
+          "basis": "confirmed",
+          "text": "HHS publishes a final rule revising its Section 504 regulation (45 CFR part 84; RIN 0945-AA27; FR doc 2026-22380), effective Jan. 4, 2027. It states that the statutory exclusion of \"gender identity disorders not resulting from physical impairments\" from \"disability\" covers \"gender dysphoria not resulting from a physical impairment,\" resolving what HHS calls ambiguity in the preamble to the 2024 rule."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 6–Dec. 28: no appeal outcome, replacement Section 1557 rule, new HHS guidance on the vacated provisions, or challenge to the Section 504 rule located; the 504 rule takes effect Jan. 4, 2027."
+        }
+      ],
+      "next": [
+        "Whether HHS proposes a replacement Section 1557 rule",
+        "Any appeal of the Tennessee v. Kennedy judgment",
+        "Any legal challenge to the Section 504 rule before it takes effect Jan. 4, 2027",
+        "How OCR treats sex- and disability-discrimination complaints from transgender patients in practice",
+        "Whether state nondiscrimination laws fill the gap"
+      ],
+      "relevance": "Reaches patients at any health program or facility receiving federal financial assistance — most hospitals, clinics and many insurers. It governs complaints to HHS, which is a separate route from the EEOC process federal employees use against their own agency. The Section 504 rule applies to HHS fund recipients; federal employees' disability claims against their own agency arise under Section 501 and go through the EEOC process.",
+      "sources": [
+        {
+          "label": "HHS notice on partial vacatur (June 1, 2026)",
+          "url": "https://www.hhs.gov/press-room/informs-covered-entities-partial-vacatur-2024-aca-nondiscrimination-final-rule-tennessee-v-kennedy.html"
+        },
+        {
+          "label": "KFF — the 2024 Section 1557 rule",
+          "url": "https://www.kff.org/affordable-care-act/the-biden-administrations-final-rule-on-section-1557-non-discrimination-regulations-under-the-aca/"
+        },
+        {
+          "label": "Federal Register — HHS Section 504 final rule (Nov. 3, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial"
+        },
+        {
+          "label": "NWLC statement on the Section 504 rule",
+          "url": "https://nwlc.org/press-release/nwlc-on-trump-vance-administrations-final-hhs-rule-weakening-disability-nondiscrimination-protections-for-people-with-gender-dysphoria/"
+        }
+      ],
+      "page": "rights"
+    },
+    {
+      "id": "medicaid-chip",
+      "title": "Medicaid and CHIP funding for care under 18",
+      "ids": "CMS final rule · 42 CFR part 441, new subpart N · FR doc 2026-16508",
+      "level": "crit",
+      "status": "In effect; NH ruling still deferred",
+      "scope": "Nationwide",
+      "connectsLabel": "Who it reaches",
+      "latest": "CMS released a final rule on August 11, 2026, published in the Federal Register on August 13, barring federal Medicaid and CHIP funds from paying for what the rule calls sex-rejecting procedures for Medicaid beneficiaries under 18 and CHIP beneficiaries under 19. It took effect October 13, 2026 and adds a new subpart N to 42 CFR part 441. The bar applies even where a provider finds the care medically necessary. Federal funds may continue for up to six months after the effective date for patients already on hormone therapy; legal analysis reports that taper does not extend to surgery or puberty blockers, while HHS's own release describes it only as covering children currently on hormone therapy — the two accounts differ. Psychotherapy remains federally covered, and states may continue coverage using state-only funds. Two challenges are pending: a Sept. 2 suit by an Oregon-led coalition of 21 attorneys general and Pennsylvania's governor, and Goe v. HHS (No. 1:26-cv-00803, D.N.H.), filed Oct. 1 by four New Hampshire families. In Goe, Judge Steven J. McAuliffe heard the preliminary-injunction motion Oct. 30 and on Nov. 16 deferred ruling, saying the record needed further development, including whether the plaintiffs' continued treatment would have been covered under New Hampshire's Medicaid plan absent the rule; both sides filed supplemental briefs Nov. 30, and a video status conference was set for Dec. 16 (docket via Clearinghouse); its outcome was not on the public docket copy (updated Dec. 13) as of Dec. 28, and no news coverage of it was located. No ruling has been located in either suit. States must update their state plan amendments; no submission deadline was located.",
+      "timeline": [
+        {
+          "date": "2026-08-11",
+          "text": "CMS releases the final rule; HHS announces it the same day.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-08-13",
+          "text": "Final rule published in the Federal Register (doc 2026-16508).",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-09-02",
+          "basis": "confirmed",
+          "text": "A coalition led by Oregon — the attorneys general of 20 states and the District of Columbia, plus Pennsylvania's governor — sues HHS and CMS, arguing the rule exceeds CMS's authority and is arbitrary and capricious. Coverage describes the coalition differently (21 attorneys general per New York's release; \"22 states and D.C.\" per KTVZ). The releases reviewed do not name the court; a complaint posted by Colorado's attorney general appears in search results captioned in the District of Massachusetts, but it could not be opened this run."
+        },
+        {
+          "date": "2026-10-13",
+          "text": "Rule takes effect.",
+          "basis": "confirmed"
+        },
+        {
+          "date": "2026-10-30",
+          "basis": "reported",
+          "text": "Four New Hampshire families (represented by GLAD Law, NCLR, the ACLU of New Hampshire and Robinson+Cole) argue for a preliminary injunction before Judge Steven J. McAuliffe in federal district court in New Hampshire; decision pending."
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 6–Dec. 28: no ruling located in either suit. Goe v. HHS (D.N.H.): on Nov. 16 the court deferred ruling on the preliminary injunction and ordered supplemental briefs, filed by both sides Nov. 30; on Nov. 25 the government moved, with plaintiffs' assent, to stay its deadline to answer the complaint until the injunction ruling; a video status conference was set for Dec. 16, and its outcome is not yet on the docket copy, which shows a Dec. 1 order staying the answer deadline and the Dec. 10 conference notice as its latest entries, and no news report of it was located (Clearinghouse, updated Dec. 13, retrieved Dec. 28 — the Nov. 16 order was not caught by earlier checks). No CMS state plan amendment template or related Federal Register notice located (Federal Register search through Dec. 28). Correction carried from Nov. 6: the Nov. 4 check said no litigation had been located; both suits were filed before that check."
+        },
+        {
+          "date": "2027-04-13",
+          "approx": "~Apr. 2027",
+          "text": "Six-month taper for patients already on hormone therapy would end. This end date is calculated from the effective date, not stated in the sources reviewed.",
+          "basis": "read"
+        }
+      ],
+      "next": [
+        "Any preliminary-injunction ruling in Goe v. HHS after the Nov. 30 supplemental briefs and the Dec. 16 status conference",
+        "Any ruling in the Oregon-led states' suit",
+        "The revised state plan amendment template CMS said it would issue",
+        "Which states continue coverage with state-only funds",
+        "A separate proposed Medicare hospital condition-of-participation rule noted by analysts"
+      ],
+      "relevance": "Reaches families on Medicaid or CHIP with a child under 18 (under 19 for CHIP), including federal employees' and veterans' families who qualify. It does not change FEHB, which is governed separately by OPM.",
+      "sources": [
+        {
+          "label": "HHS announcement (Aug. 11, 2026)",
+          "url": "https://www.hhs.gov/press-room/hhs-ends-medicaid-chip-funding-sex-rejecting-procedures-children.html"
+        },
+        {
+          "label": "Federal Register — final rule",
+          "url": "https://www.federalregister.gov/documents/2026/08/13/2026-16508/medicaid-program-prohibition-on-federal-medicaid-and-childrens-health-insurance-program-funding-for"
+        },
+        {
+          "label": "Holland & Knight analysis",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/08/cms-final-rule-prohibits-federal-medicaid-chip-funding"
+        },
+        {
+          "label": "KFF explainer",
+          "url": "https://www.kff.org/quick-insights/new-regulation-prohibits-federal-medicaid-funds-from-covering-gender-affirming-medical-care-for-young-people/"
+        },
+        {
+          "label": "New York AG — states sue over the rule (Sept. 2, 2026)",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-protect-gender-affirming-care-transgender-youth"
+        },
+        {
+          "label": "KTVZ — Oregon leads coalition suit (Sept. 3, 2026)",
+          "url": "https://ktvz.com/news/2026/09/03/oregon-leads-22-states-in-lawsuit-challenging-cuts-for-gender-affirming-care/"
+        },
+        {
+          "label": "Concord Monitor — NH families seek injunction (Oct. 30, 2026)",
+          "url": "https://www.concordmonitor.com/2026/10/30/nh-families-medicaid-lawsuit/"
+        },
+        {
+          "label": "NHPR — NH trans teens ask judge to pause rule (Nov. 9, 2026)",
+          "url": "https://www.nhpr.org/nh-news/2026-11-09/nh-trans-teens-seeks-pause-rule-banning-medicaid-funded-gender-affirming-care"
+        },
+        {
+          "label": "Clearinghouse — Goe v. HHS, No. 1:26-cv-00803 (D.N.H.) docket and summary",
+          "url": "https://clearinghouse.net/case/48567/"
+        }
+      ],
+      "page": "rights"
+    },
+    {
+      "id": "id-documents",
+      "title": "Passports and sex markers on federal ID",
+      "ids": "Orr v. Trump · Supreme Court stay, Nov. 6, 2025",
+      "level": "warn",
+      "status": "Policy enforceable; case ongoing",
+      "scope": "Nationwide",
+      "connectsLabel": "Who it reaches",
+      "latest": "After a January 2025 executive order, the State Department stopped issuing passports with a sex designation differing from sex assigned at birth, and stopped issuing the X marker. A federal court in Massachusetts issued a preliminary injunction on June 17, 2025 blocking the policy and ordering a return to the prior practice. The First Circuit declined to stay that ruling. On November 6, 2025 the Supreme Court granted the administration's emergency application and stayed the injunction over three dissents, allowing the policy to be enforced while the case continues. That order was not a ruling on the merits. The ACLU's case page (last updated Oct. 2, 2026) says the case is back in the district court in discovery, which is expected to run at least until spring 2027; no merits decision has issued.",
+      "timeline": [
+        {
+          "date": "2025-01-20",
+          "approx": "Jan. 2025",
+          "text": "Executive order directs federal documents to reflect sex assigned at birth; the State Department stops issuing X markers.",
+          "basis": "reported"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Federal court in Massachusetts issues a preliminary injunction blocking the passport policy.",
+          "basis": "reported"
+        },
+        {
+          "date": "2025-11-06",
+          "text": "Supreme Court stays the injunction on the administration's emergency application; the three liberal justices dissent, with a written dissent by Justice Jackson. Not a merits ruling.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 6–Dec. 28: no merits decision located. The ACLU case page (last updated Oct. 2, 2026) says the case is back in the district court in the discovery phase, expected to continue at least until spring 2027, and that the court allowed discovery over the government's objection."
+        }
+      ],
+      "next": [
+        "A merits ruling in the district court or First Circuit",
+        "Whether the Supreme Court takes the case on the merits",
+        "Whether the policy extends to other federal records"
+      ],
+      "relevance": "Reaches any transgender, nonbinary or intersex person applying for or renewing a U.S. passport. A passport that does not match how a person presents can create problems at security checkpoints and in employment verification.",
+      "sources": [
+        {
+          "label": "ACLU — Q&A on Orr v. Trump",
+          "url": "https://www.aclu.org/trumps-assault-on-transgender-rights/qa-orr-v-trump"
+        },
+        {
+          "label": "NBC News — Supreme Court order",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-trump-enforce-passport-restrictions-targeting-tra-rcna235999"
+        },
+        {
+          "label": "ACLU press release",
+          "url": "https://www.aclu.org/press-releases/supreme-court-allows-trump-administration-to-enforce-discriminatory-passport-policy"
+        }
+      ],
+      "page": "rights"
+    },
+    {
+      "id": "state-laws",
+      "title": "State laws restricting care",
+      "ids": "50-state landscape · KFF and Williams Institute counts",
+      "level": "warn",
+      "status": "28 states restrict youth care",
+      "scope": "States",
+      "connectsLabel": "What the numbers cover",
+      "latest": "KFF's policy tracker, last updated November 6, 2026, counts 28 states (27 at its Sept. 29 update) with laws or policies limiting youth access to gender-affirming care, 24 states imposing professional or legal penalties on practitioners who provide it to minors, and 18 states facing or having faced lawsuits over those laws; it estimates 54% of transgender youth aged 13 to 17 live in a state with such a law; KFF counts states that have enacted such a law or policy at some point, and points to a separate table for which are currently in effect. The Williams Institute, in a January 2026 report, also counts 27 states, notes Montana's ban cannot currently be enforced because of a court order, and counts 17 states barring Medicaid funds for minors' care and 29 states that had adopted at least one of four restriction types by the end of 2025. Counts of bills introduced in 2025 differ widely by tracker — the ACLU documented more than 600, the Trans Legislation Tracker over 1,014, and TransLash 701. No reliable national count of states restricting care for adults was located; several states' laws reach some adults through Medicaid or facility restrictions.",
+      "timeline": [
+        {
+          "date": "2025-06-18",
+          "text": "United States v. Skrmetti: the Supreme Court upholds Tennessee's ban on gender-affirming care for minors, leaving state bans largely in place.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-01-15",
+          "approx": "Jan. 2026",
+          "text": "Williams Institute report on 2025 state legislation: 27 states ban or substantially restrict youth care; 17 bar Medicaid funds for minors' care; Montana's ban unenforceable under a court order.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "KFF tracker last updated: 27 states limiting youth access, 24 penalizing practitioners, 18 facing lawsuits.",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-11-06",
+          "basis": "reported",
+          "text": "KFF tracker updated Nov. 6, 2026: 28 states with laws or policies limiting youth access (up from 27 at the Sept. 29 update), 24 penalizing practitioners, 18 facing or having faced lawsuits; 54% of transgender youth aged 13–17 live in such a state. KFF's map counts states that have enacted a law or policy at some point; which state was added was not identified on this run. (Found on the Nov. 9 check.)"
+        },
+        {
+          "date": "2026-12-28",
+          "basis": "read",
+          "text": "Checked Nov. 13–Dec. 28: KFF tracker still dated Nov. 6, 2026 (re-checked Dec. 28); counts unchanged (28 / 24 / 18; 54%)."
+        }
+      ],
+      "next": [
+        "State legislative sessions opening in January 2027",
+        "Whether any state extends restrictions to adults",
+        "Litigation outcomes in the 18 states with pending or past suits",
+        "Whether the federal Medicaid rule prompts states to drop state-funded coverage"
+      ],
+      "relevance": "These are state laws, so they reach people by where they live rather than by where they work. A federal employee's FEHB coverage is set federally, but a state ban can still remove local providers. This section tracks the national picture and links to the trackers that maintain state-by-state detail; it is not a 50-state legal summary and should not be relied on as one.",
+      "sources": [
+        {
+          "label": "KFF — gender-affirming care policy tracker",
+          "url": "https://www.kff.org/lgbtq/gender-affirming-care-policy-tracker/"
+        },
+        {
+          "label": "Williams Institute — 2025 state legislation report (PDF)",
+          "url": "https://williamsinstitute.law.ucla.edu/wp-content/uploads/2025-Anti-Trans-Legislation-Jan-2026.pdf"
+        },
+        {
+          "label": "HRC — transgender healthcare alert",
+          "url": "https://www.hrc.org/resources/alert-transgender-healthcare"
+        },
+        {
+          "label": "Campaign for Southern Equality — adult access",
+          "url": "https://southernequality.org/transadults/"
+        }
+      ],
+      "page": "rights"
     }
   ],
   "voices": [
     {
       "org": "AFGE",
       "bill": "No statement located",
-      "eeoc": "Opposes; says cases will take longer at greater cost",
-      "lit": "Plaintiff: EEOC class-freeze suit; Schedule P/C suits"
+      "eeoc": "Opposes; filed comments arguing the 30-day window violated the APA; extension request not granted",
+      "lit": "Plaintiff: EEOC class-freeze suit; Schedule P/C suits; OPM suitability & appraisal rules suit"
     },
     {
       "org": "NTEU",
@@ -395,19 +1491,19 @@
       "org": "NFFE / NAGE",
       "bill": "No statement located",
       "eeoc": "Not yet checked",
-      "lit": "—"
+      "lit": "NFFE plaintiff: OPM suitability & appraisal rules suit"
     },
     {
       "org": "GLAD Law / NCLR",
       "bill": "No statement located",
       "eeoc": "Not yet checked",
-      "lit": "Counsel: Talbott v. United States"
+      "lit": "Counsel: Talbott v. United States; New Hampshire families' Medicaid-rule suit"
     },
     {
       "org": "Lambda Legal / HRC",
       "bill": "No statement located",
       "eeoc": "Not yet checked",
-      "lit": "Counsel: Shilling v. United States"
+      "lit": "Counsel: Shilling v. United States; HRC Foundation is co-counsel in Doe v. Kupor"
     }
   ],
   "openQuestions": [
@@ -415,7 +1511,10 @@
     "For a current employee: removal, reassignment, or something else — and what appeal rights apply?",
     "Is there any path to show the diagnosis doesn't affect job performance, or is it a strict bar?",
     "Which positions and certifications government-wide already carry a mental-health standard, and at how many agencies?",
-    "Would AFGE have a formal consultation role in the 180-day agency rulemaking?"
+    "Would AFGE have a formal consultation role in the 180-day agency rulemaking?",
+    "Does the bill's reference to \"government-wide personnel suitability standards\" point to OPM's 5 CFR Part 731 suitability framework, and would agencies use that route rather than their own rules?",
+    "Did WFP or AFGE comment on OPM's excepted-service proposal (RIN 3206-AO92; comments closed Nov. 17), which reopens 5 CFR part 731 — the suitability framework CRS names as one route for the mental health standards H.R. 10319 keys off?",
+    "Does HHS's Nov. 3 Section 504 rule — reading the Rehabilitation Act's exclusion to cover gender dysphoria not resulting from a physical impairment — bear on the Rehabilitation Act limits raised in question 1, given that it covers HHS fund recipients rather than federal employment under Section 501?"
   ],
   "changeLog": [
     {
@@ -425,6 +1524,130 @@
     {
       "date": "2026-09-15",
       "text": "Site reorganized into five pages with a plain-language overview; “Why it matters” notes rewritten as factual “How it connects” notes."
+    },
+    {
+      "date": "2026-09-18",
+      "text": "Checked — no bill movement (Congress.gov data still dated Sept. 14; no cosponsors, no Senate companion, no hearing). Replaced the Sept. 30 funding date with the Dec. 11 CR expiration after confirming the FY2027 continuing resolution was enacted in early September. Added FY2027 NDAA and CR status to the related-bills lane. EEOC comment deadline still Sept. 28; no Ninth Circuit ruling in Shilling; no Supreme Court action yet on the Talbott petition."
+    },
+    {
+      "date": "2026-09-21",
+      "text": "Checked — no bill movement. Congress.gov data now dated Sept. 18; still no cosponsors, no Senate companion, no related bills and no hearing noticed. Added AFGE's Sept. 21 action alert asking members to comment on the EEOC rule and to request a comment-period extension, and the docket comment count. Added the failed July 14 Senate cloture vote on the FY2027 NDAA to the related-vehicles lane. No Supreme Court action on the Talbott petition and no Ninth Circuit ruling in Shilling. Note: the public site had not picked up the Sept. 18 update; this push carries both."
+    },
+    {
+      "date": "2026-09-25",
+      "text": "Checked — no bill movement. GovInfo bill status data still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no hearing. EEOC comment deadline holds at Sept. 28 with 1,379 comments on the docket and no extension notice published. Added the Talbott Supreme Court docket number (No. 26-272) and the reported response deadline; corrected the Shilling trial date to Nov. 3, 2026 (Tacoma). Added a new workforce lane for the FEHB gender-transition coverage exclusion and Doe v. Kupor (filed Aug. 5, 2026, D.D.C.). Added OPM's Suitability and Fitness final rule, effective July 30, 2026, to the related lane — it expands suitability actions against current employees but contains no medical or mental-health standard. Note: the public site was still serving the Sept. 15 data, so the Sept. 18 and Sept. 21 pushes did not land; this push carries all three updates."
+    },
+    {
+      "date": "2026-09-28",
+      "text": "Checked — no bill movement. GovInfo bill status data still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no hearing noticed. Confirmed against the Federal Register that the EEOC comment period closes today, Sept. 28, with no extension notice and no final rule published — AFGE's Sept. 21 extension request was not granted; the docket comment total could not be re-checked (regulations.gov rate limit). No reported Supreme Court action in Talbott and no Ninth Circuit ruling in Shilling; the Supreme Court docket page could not be retrieved, so the brief in opposition is unverified. Added the CRS bill summary as a source. NOTE: the public site is still serving the Sept. 15 data. This run was a scheduled cloud run with no browser access, so the GitHub push could not be attempted; the Sept. 18, 21, 25 and Sept. 28 updates are carried in the Claude artifact only."
+    },
+    {
+      "date": "2026-10-02",
+      "text": "Checked — no bill movement. GovInfo bill status data still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no hearing noticed. Three confirmed changes elsewhere. (1) The EEOC comment period closed Sept. 28 with 2,324 comments; no extension was granted and no final rule has published, so the lane moves from \"comments close today\" to \"final rule pending.\" (2) In Talbott (No. 26-272) the Supreme Court granted an extension on Sept. 25 moving the respondents' answer from Oct. 1 to Nov. 2, 2026, and on Oct. 1 two amicus briefs supporting review were filed — one by West Virginia and 21 other states, one by Lt. Gen. Michael Flynn (USA-ret.) and allied organizations; the petition-filing date is corrected to Aug. 27 per the docket. (3) Added a new workforce lane for OPM's suitability rules and AFGE v. OPM (No. 3:26-cv-08835, N.D. Cal., filed Aug. 24, 2026), in which AFGE, AFSCME, NFFE and IFPTE challenge the rule letting OPM declare a current employee unsuitable and direct removal — relevant because CRS's summary of H.R. 10319 names government-wide suitability standards as one route for the mental health standards the bill keys off. Also corrected the Doe v. Kupor filing date to Aug. 3, 2026 and added its docket number; confirmed the CR as P.L. 119-103 signed Sept. 2, resolving the earlier Sept. 2/3 conflict. No trigger met. NOTE: the public site is still serving the Sept. 15 data. This was a scheduled cloud run with no access to Cody's Chrome and no valid GitHub credentials, so the push could not be attempted — the fifth run in a row. The Sept. 18, 21, 25, 28 and Oct. 2 updates are carried in the Claude artifact only; data.json must be uploaded to the repo manually or from a run with browser access."
+    },
+    {
+      "date": "2026-10-05",
+      "text": "Checked — no bill movement. GovInfo bill status still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Two additions this run. (1) Added the Sept. 2, 2026 ruling in AFGE v. EEOC (No. 1:26-cv-02640, D.D.C.), in which Judge Kollar-Kotelly denied a temporary restraining order but ordered limited discovery into whether a coordinated policy caused the federal-sector class-case delays — the class-freeze suit has been in the tracker since the baseline but its first ruling was not. (2) Added what AFGE's filed comment on the EEOC rule actually argues: that the rule undermines the 1972 Act's framework and that the 30-day window denied a meaningful opportunity to comment under the APA. Noted a conflict in comment totals — 2,324 on the Federal Register docket record versus more than 1,700 as reported by Federal News Network on Oct. 2; the docket figure is carried. No change in Talbott (No. 26-272): no order, no conference date, response still due Nov. 2. No Ninth Circuit decision in Shilling. No ruling in Doe v. Kupor or AFGE v. OPM. No trigger met. NOTE: the public site is still serving the Sept. 15 data. This was a scheduled cloud run with no access to Cody's Chrome and no GitHub credentials, so the push could not be attempted — the sixth run in a row. The Sept. 18, 21, 25, 28, Oct. 2 and Oct. 5 updates are carried in the Claude artifact only; data.json must be uploaded to the repo manually or from a run with browser access."
+    },
+    {
+      "date": "2026-10-12",
+      "text": "Checked — no bill movement. GovInfo bill status still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Three confirmed additions, all from the Federal Register. (1) OPM's \"Employment in the Excepted Service\" proposed rule (RIN 3206-AO92), published Sept. 18, 2026 with comments due Nov. 17 — it conforms ten parts of 5 CFR to Schedules E, Policy/Career and G and authorizes Pathways conversions into Schedule Policy/Career, and it amends part 731 only to treat Schedule G appointees as political appointees; the rule text adds no medical or mental-health standard and does not mention gender dysphoria. Added to the Schedule Policy/Career, suitability and related lanes, with Nov. 17 as a new key date and a new watch card. (2) OPM reopened comments on its \"Promoting Employee Accountability\" proposed rule (5 CFR parts 412, 432, 715, 752) from Sept. 15 to Sept. 29 — added to the suitability lane; that window has closed. (3) OPM's Sept. 15 request for information on FEHB plan offerings, comments due Nov. 16 — added to the FEHB lane with a note that it concerns the number of plan options, not the gender-transition exclusion. Also added Nov. 9 as a key date: the House is in a district work period and next votes are expected that day, the earliest any action on the bill is possible. Confirmed no EEOC final rule — the only EEOC Federal Register document since Aug. 28 is an unrelated Oct. 5 notice and nothing from the EEOC is on the public-inspection list. No change in Talbott (No. 26-272): no brief in opposition, no conference distribution, response still due Nov. 2. No Ninth Circuit decision in Shilling. The Doe v. Kupor and AFGE v. OPM dockets could not be retrieved this run and are marked unverified rather than confirmed. FY2027 appropriations: 3 of 12 bills have passed the House, none the Senate floor; CR runs to Dec. 11. No trigger met. NOTE: the public site is still serving the Sept. 15 data. This was a scheduled cloud run with no browser access and no GitHub credentials, so the push could not be attempted — the seventh run in a row. The Sept. 18, 21, 25, 28, Oct. 2, Oct. 5 and Oct. 12 updates are carried in the Claude artifact only; data.json must be uploaded to the repo manually or from a run that has browser access."
+    },
+    {
+      "date": "2026-10-16",
+      "text": "Checked — no changes. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no hearing. No EEOC final rule (Federal Register and public-inspection list checked). Talbott (No. 26-272): no new docket entries since Oct. 1; response still due Nov. 2. No Ninth Circuit decision in Shilling; no rulings located in Doe v. Kupor or AFGE v. OPM (dockets not retrievable this run). No Senate floor action on the FY2027 NDAA. No trigger met. NOTE: the public site is still serving the Sept. 15 data; this run built on the Oct. 12 artifact data, which is newer than the repo copy. Claude in Chrome tools were not available in this scheduled cloud run, so the GitHub push could not be attempted — the eighth run in a row. data.json must be uploaded to the repo manually or from a run with browser access."
+    },
+    {
+      "date": "2026-10-19",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. No EEOC final rule (Federal Register since Oct. 15 and public-inspection list checked). Talbott (No. 26-272): Supreme Court docket unchanged since Oct. 1; response due Nov. 2 — now 14 days out. No Ninth Circuit decision in Shilling. Doe v. Kupor: added that the case is before Judge Amit P. Mehta with briefing reported ongoing (Georgetown litigation tracker); no ruling located. AFGE v. OPM: no ruling located. Noted OPM's three Oct. 19 final rules (administrative leave, senior-professional appraisal, time-in-grade) — none amends 5 CFR part 731 or sets a medical standard. No trigger met. NOTE: the public site is still serving the Sept. 15 data. Claude in Chrome tools were not available in this scheduled cloud run, so the GitHub push could not be attempted — the ninth run in a row. data.json must be uploaded to the repo manually or from a run with browser access."
+    },
+    {
+      "date": "2026-10-23",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. No EEOC final rule; the only EEOC item on the Federal Register public-inspection list is an Oct. 30 Commission meeting notice on rescinding arrest-and-conviction-records guidance, which is unrelated to the federal-sector EEO rule (added to the EEOC lane). Talbott (No. 26-272): Supreme Court docket unchanged since Oct. 1; response due Nov. 2 — 10 days out. No Ninth Circuit decision in Shilling; trial still listed for November. No rulings located in Doe v. Kupor or AFGE v. OPM (dockets not retrievable this run). No new OPM rule or guidance on medical, fitness or clearance standards. No trigger met. NOTE: the public site is still serving the Sept. 15 data. Claude in Chrome tools were not available in this scheduled cloud run, so the GitHub push could not be attempted — the tenth run in a row. data.json must be uploaded to the repo manually or from a run with browser access."
+    },
+    {
+      "date": "2026-10-26",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no hearing, no CBO estimate. New (reported): the sponsor did not seek reelection — she ran for South Carolina governor and finished last in the June primary — so her House term ends Jan. 3, 2027; added to bill actions, overview and the reintroduction trigger. EEOC: no final rule; added the conflicting comment counts (1,727 posted on Regulations.gov vs. 2,324 on the Federal Register record). Talbott: docket unchanged since Oct. 1; response due Nov. 2 (7 days). Shilling: no Ninth Circuit decision; trial Nov. 3 (8 days). No rulings located in Doe v. Kupor or AFGE v. OPM (dockets not retrievable). No trigger met. NOTE: the public site is still serving the Sept. 15 data; Claude in Chrome tools were not available in this scheduled cloud run, so the GitHub push could not be attempted — the eleventh run in a row."
+    },
+    {
+      "date": "2026-10-30",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. EEOC: no final rule (Federal Register search for RIN 3046-AB46 returns only the Aug. 28 proposal; 1,727 comments posted on Regulations.gov). Talbott (No. 26-272): docket unchanged since Oct. 1; response due Nov. 2 (3 days). Shilling: no Ninth Circuit decision; trial reported for Nov. 3 (4 days). No rulings located in AFGE v. EEOC (since Sept. 2), Doe v. Kupor or AFGE v. OPM. Added the MSPB's Feb. 2026 repeal of its Schedule Policy/Career conversion-appeal rules (reported). Replaced the EEOC watch card with the Nov. 3 election / Nov. 9 House return. No trigger met. NOTE: the public site is still serving the Sept. 15 data; Claude in Chrome tools were not available in this scheduled cloud run, so the GitHub push could not be attempted — the twelfth run in a row."
+    },
+    {
+      "date": "2026-11-02",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. EEOC: no final rule; its only public-inspection item cancels the Oct. 30 meeting (unrelated). Talbott (No. 26-272): response due today; no brief in opposition on the docket yet. Shilling: no Ninth Circuit decision; trial reported for Nov. 3 (tomorrow). OPM's Oct. 29 human-capital rule (5 CFR 250) sets no medical standard. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version; Claude in Chrome tools were not available in this scheduled cloud run, so the push could not be attempted — the thirteenth run in a row."
+    },
+    {
+      "date": "2026-11-04",
+      "text": "Added a sixth page, “What's being lost,” covering transgender healthcare access and related rights: FEHB coverage (moved here from EEOC & Workforce), VA care for veterans, ACA Section 1557, the Medicaid and CHIP funding rule, passports and federal ID, and the state-law landscape. Also recorded that the public GitHub site had not updated since Sept. 15 because the browser push step was failing silently."
+    },
+    {
+      "date": "2026-11-06",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) Talbott (No. 26-272): respondents filed their brief in opposition Nov. 2 (Supreme Court docket); no reply or conference distribution yet. (2) Election: AP-based results report Democrats won both chambers for the 120th Congress (reported). (3) New HHS Section 504 final rule (Nov. 3; effective Jan. 4, 2027) excluding gender dysphoria not resulting from a physical impairment from \"disability\" for HHS-funded programs — added to the Section 1557 lane, related lane, key dates and open questions; it does not govern federal employment. (4) Correction to the Medicaid/CHIP lane: two challenges were already pending — an Oregon-led 21-attorney-general suit filed Sept. 2 and a New Hampshire families' suit with a preliminary-injunction hearing Oct. 30; the Nov. 4 entry saying none was located was wrong. (5) FEHB: added the reported 2027 call-letter extension of the exclusion and Open Season dates (Nov. 9–Dec. 14). (6) Passports: ACLU page (Oct. 2) says Orr is in discovery through at least spring 2027. Collapsed repeated no-change checks in six lanes into summary lines. Replaced the Medicaid-taper watch card. No EEOC final rule; no rulings located in AFGE v. OPM or Doe v. Kupor (dockets not retrievable). No trigger met."
+    },
+    {
+      "date": "2026-11-09",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) FEHB — Doe v. Kupor: amended complaint adding a sixth plaintiff (Nov. 2); motions for a preliminary injunction and provisional class certification (Nov. 4); joint proposed briefing schedule (Nov. 6), from the Clearinghouse docket copy. Replaced the Medicaid watch card with this one. (2) State laws — KFF tracker updated Nov. 6: 28 states limiting youth access (was 27), 54% of trans youth 13–17 in such states. (3) AFGE v. EEOC — Law360 reports a Nov. 3 AFGE motion to compel disclosure on the class-complaint freeze (reported). No EEOC final rule; Talbott docket unchanged since the Nov. 2 opposition; no Shilling decision or confirmation the trial began; no ruling located in the Medicaid/CHIP suits or AFGE v. OPM (docket not retrievable). Updated no-change check lines in place. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version; the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available, so the public site was not updated."
+    },
+    {
+      "date": "2026-11-13",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) FEHB — Doe v. Kupor: after a Nov. 12 scheduling conference the court set briefing — government opposition and cross-motion to dismiss due Nov. 24, plaintiffs' reply Dec. 7, government reply Dec. 14 (docket via Clearinghouse); added to key dates and the watch card. (2) Correction, Shilling: the Clearinghouse docket summary says the Nov. 3 trial and dispositive-motion deadlines were vacated Aug. 4 on the parties' stipulation, discovery runs to Nov. 30, and the Ninth Circuit vacated submission after Little v. Hecox and set reargument for Nov. 10 (not confirmed held); earlier entries treating a November trial as scheduled were wrong. (3) OPM noted a Nov. 12 request to renew the SF 86 without change (comments due Dec. 14). No EEOC final rule; Talbott docket unchanged since the Nov. 2 opposition; no ruling located in the Medicaid/CHIP suits or AFGE v. OPM (docket not retrievable); KFF tracker unchanged (Nov. 6). Updated no-change check lines in place. No trigger met."
+    },
+    {
+      "date": "2026-11-16",
+      "text": "Checked — no changes. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. No EEOC final rule (RIN search and public-inspection list checked); Talbott (No. 26-272) docket unchanged since the Nov. 2 opposition; no Shilling decision and no confirmation the Nov. 10 reargument was held; Doe v. Kupor docket unchanged since the Nov. 12 scheduling order; no ruling located in the Medicaid/CHIP suits or AFGE v. OPM (docket not retrievable); KFF tracker unchanged (Nov. 6); no new VA, HHS, OPM or passport action. Updated the comment-deadline watch card (RFI closes today, excepted-service rule tomorrow), refreshed no-change check lines in place, and folded an older FEHB check into its summary line. No trigger met."
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) Talbott (No. 26-272): government reply filed Nov. 16; petition distributed Nov. 17 for the Supreme Court's Dec. 4 conference (docket) — added as a key date and watch card. (2) EEOC: Sunshine Act notice (Nov. 18) sets a Nov. 23 open Commission meeting to consider \"Management Directive 716\"; content not described — added to the EEOC lane, key dates and watch. Still no final federal-sector rule. (3) OPM: excepted-service comment period closed Nov. 17; Nov. 20 confirmation of an Aug. 14 direct final rule updating the Civil Service Rules (5 CFR parts 2–10) noted in the Schedule P/C lane — no part 731 change, no medical standard. No ruling in Doe v. Kupor (opposition due Nov. 24), Shilling, AFGE v. OPM (docket not retrievable), AFGE v. EEOC, the Medicaid/CHIP suits or Orr; KFF unchanged (Nov. 6); no new VA or HHS action. Replaced the passed comment-deadline watch card. No trigger met. Later the same day: created a separate EEOC Rule Watch tracker for RIN 3046-AB46 and linked it from the EEOC lane; marked the January harassment-guidance and February Lusardi entries as context rather than part of the rule; dropped the unrelated Oct. 30 arrest-records meeting reference."
+    },
+    {
+      "date": "2026-11-20",
+      "text": "The EEOC federal-sector rule (RIN 3046-AB46), AFGE v. EEOC and Management Directive 716 are now tracked only in the separate EEOC Rule Watch tracker. Removed the EEOC lane and the Nov. 23 MD-716 date from this tracker, added a link to EEOC Rule Watch under related bills and orders, and replaced the EEOC watch card with the Dec. 11 funding deadline. The 'On EEOC rule' column in Who's on record is no longer updated."
+    },
+    {
+      "date": "2026-11-23",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. One addition: the Senate Appropriations Committee finished releasing draft text for all 12 FY2027 bills on Nov. 16; the FSGG, Defense, Labor-HHS and MilCon-VA drafts contain no reference to gender dysphoria or transgender status (confirmed from the text); leaders had not agreed on a vehicle past Dec. 11 as of Nov. 18, with a second short-term CR into March or April reported under discussion — added to the related lane and the funding watch card. No change: Talbott (No. 26-272) docket unchanged since the Nov. 17 distribution for the Dec. 4 conference; no Shilling decision or confirmation of the Nov. 10 reargument; Doe v. Kupor docket unchanged since the Nov. 12 order (government opposition due Nov. 24); no OPM Federal Register documents after Nov. 20 and no excepted-service final rule; no ruling located in AFGE v. OPM (docket not retrievable), the Medicaid/CHIP suits or Orr; KFF unchanged (Nov. 6); no new VA or HHS action. Refreshed no-change check lines in place. No trigger met."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) FEHB — Doe v. Kupor: government filed its opposition to the preliminary-injunction and provisional class motions with a cross-motion to dismiss on Nov. 24 (ECF 31; relies on Skrmetti, argues no irreparable harm, opposes provisional class); lane, key date and watch card updated. (2) Military — added the Nov. 17 D.C. Circuit order (2–1) denying a stay of its June 1 Talbott ruling, keeping currently serving plaintiffs (27 per their lawyers) from separation (reported, AP). No change: Talbott Supreme Court docket (Dec. 4 conference); no Shilling decision or confirmation of the Nov. 10 reargument; no ruling in AFGE v. OPM (docket not retrievable), the Medicaid/CHIP suits or Orr; no OPM rule after Nov. 20 (two Nov. 27 information-collection notices only) and no excepted-service final rule; no funding deal past Dec. 11 located; KFF unchanged (Nov. 6); no new VA or HHS action. No trigger met."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Change: Shilling — the Clearinghouse case summary (updated Nov. 23) says the Ninth Circuit vacated the Nov. 10 reargument on Nov. 6 and reset it for Jan. 5, 2027, and the district court on Nov. 9 extended discovery from Nov. 30 to Feb. 28, 2027 (reported; not confirmed on the court dockets). Military lane, key dates and next steps updated; earlier entries treating Nov. 10 and Nov. 30 as live dates corrected. Also noted Congress returned Nov. 30 with no funding deal reported before the Dec. 11 CR expiration. No change: Talbott docket (Dec. 4 conference); Doe v. Kupor (plaintiffs' reply due Dec. 7); no ruling in AFGE v. OPM (docket not retrievable), the Medicaid/CHIP suits or Orr; no OPM Federal Register documents after Nov. 27 and no excepted-service final rule; KFF unchanged (Nov. 6); no new VA or HHS action. Refreshed no-change check lines in place. No trigger met."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Changes: (1) Military — Talbott: on Dec. 3 Judge Reyes issued a class-certification order and opinion with three subclasses and appointed class counsel (reported); sources conflict with the June 30 certification already in the tracker, and the relationship is noted rather than resolved. The Supreme Court petition is at today's Dec. 4 conference; no order on the docket as of this check. Added Dec. 3 and Dec. 7 key dates. (2) Funding — as of Dec. 3 no vehicle agreed; a stopgap into March or a broader package that could carry the NDAA are under discussion, NDAA text expected the week of Dec. 7; no transgender or federal-workforce rider reported (Roll Call). (3) VA — added the 2025 C.M. v. Collins case (closed June 2025 after VA restored one veteran's hormone therapy) as background. No change: Doe v. Kupor (plaintiffs' reply due Dec. 7); no ruling in AFGE v. OPM (docket not retrievable), Shilling, the Medicaid/CHIP suits or Orr; no OPM rule bearing on part 731 (only a Dec. 3 FOIA update) and no excepted-service final rule; KFF unchanged (Nov. 6); no new HHS action. Refreshed no-change check lines in place. No trigger met."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate. Updates: (1) Funding — no deal announced as of Dec. 7; Thune's vehicle is H.R. 2913 (Ukraine aid/Russia sanctions), a stopgap into March is the reported direction with a one-week patch as fallback, and the Iran-funding dispute is the holdup; no NDAA compromise text located; no transgender, gender-dysphoria or federal-workforce rider reported (HNGN, Dec. 7). (2) Talbott (No. 26-272): docket shows no order and no redistribution after the Dec. 4 conference as of the early-morning Dec. 7 check, before that day's order list. No change: Doe v. Kupor (plaintiffs' reply due today; Clearinghouse docket still ends at ECF 31); Shilling (Clearinghouse still dated Nov. 23); no ruling in AFGE v. OPM (docket not retrievable), the Medicaid/CHIP suits or Orr; no OPM Federal Register document after Dec. 3 and no excepted-service final rule; no Federal Register document mentioning gender dysphoria since Dec. 3; KFF unchanged (Nov. 6); no new VA or HHS action. Refreshed no-change check lines and watch cards in place. No trigger met."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Checked — no bill movement found: no cosponsors, Senate companion, related bills, hearing or CBO estimate located (GovInfo's live record could not be retrieved this run; last seen dated Sept. 18 on Dec. 7). Updates: (1) Talbott (No. 26-272): no order after the Dec. 4 conference; the petition was distributed Dec. 7 for today's Dec. 11 conference (Supreme Court docket) — an order would ordinarily come Dec. 14. (2) Funding: the Senate blocked Thune's year-end package 45–50 on Dec. 9; the House passed a stopgap to March 19, 2027, 344–74, the same day; the Senate set a Dec. 11 vote on taking it up, with possible slippage to Saturday (reported). Added March 19 as a key date. (3) NDAA: compromise FY2027 text released Dec. 8 — codifies the DoDEA girls'-sports bar, drops the TRICARE gender-affirming-care restriction, and reports no language on the service ban or civilian federal employment (reported). Neither vehicle carries a reported rider on federal fitness or medical standards. No change: Doe v. Kupor (Clearinghouse copy still ends at ECF 31; plaintiffs' Dec. 7 reply not yet visible; government reply due Dec. 14); Shilling (Clearinghouse still dated Nov. 23); no excepted-service final rule located; no ruling located in AFGE v. OPM, the Medicaid/CHIP suits or Orr; KFF unchanged (Nov. 6); no new VA or HHS action. Refreshed check lines and watch cards in place. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version — the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 retrieved Dec. 14, still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Changes: (1) Funding — the Senate passed the House stopgap 82–14 on Dec. 11 and the President signed it (reported); most agencies are funded to March 19, 2027; no rider on federal fitness or medical standards reported. (2) NDAA — the House rejected the rule for the compromise NDAA and FISA 702 extension 197–224 on Dec. 10 (House Clerk roll call 351); the Rules Committee is reported to meet again Dec. 14; coverage adds that a provision on transgender military children's access to DoDEA facilities was also dropped. (3) FEHB — Doe v. Kupor: plaintiffs filed their reply (ECF 34) and opposition to dismissal (ECF 35) Dec. 7; supplemental declarations allowed Dec. 8; government reply due today; no hearing or ruling. (4) OPM — \"Promoting Employee Accountability\" final rule published Dec. 9, effective Jan. 8, 2027 (5 CFR 412, 432, 715, 752); no medical standard, no part 731 change. (5) Medicaid/CHIP — found the Nov. 16 order in Goe v. HHS deferring the preliminary-injunction ruling pending supplemental briefs (filed Nov. 30); status conference Dec. 16. Talbott (No. 26-272): no order on the docket as of 8 a.m. ET Dec. 14, before the 9:30 a.m. order list — the order list was not checked. No change: Shilling (Clearinghouse still dated Nov. 23); no excepted-service final rule; no ruling located in AFGE v. OPM or Orr; KFF unchanged (Nov. 6); no new VA or HHS action; no statements on the bill from the tracked organizations. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version — the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 retrieved Dec. 18, still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Changes: (1) NDAA — the House rejected a second rule 212–216 on Dec. 15 and the compromise bill (H.R. 11244) under suspension 205–216 on Dec. 16; no further vote announced as of Dec. 17 (reported). (2) Talbott (No. 26-272) — the Dec. 14 order list took no action on the petition and the docket shows no further distribution as of Dec. 17. (3) VA — reported (LGBTQ Nation, Dec. 14) that the enacted full-year FY2027 MilCon-VA appropriation omits the gender-affirming-care rider of prior House bills; text not reviewed. (4) Added Jan. 1 (2027 FEHB plan year) and Dec. 16 (NDAA vote) key dates; replaced all three watch cards. No change: Doe v. Kupor (fully briefed; government's Dec. 14 reply not yet on the public docket copy; no hearing or ruling); Goe v. HHS (Dec. 16 status conference outcome not yet public; no ruling); Shilling (no decision; argument Jan. 5); no excepted-service final rule and no OPM document bearing on part 731 (Dec. 15–16 documents only a pay correction and information collections); no ruling located in AFGE v. OPM or Orr; KFF unchanged (Nov. 6); no new HHS action; no statements on the bill from the tracked organizations. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version — the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 retrieved Dec. 21, still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Changes: (1) NDAA — the Senate failed 56–42 on Dec. 20 to invoke cloture on S. 4784 and adjourned to pro forma sessions until Jan. 3 (Senate Press Gallery); with three failed House votes, no FY2027 NDAA is likely before this Congress ends; no language on civilian federal employment reported. Added key date and replaced the NDAA watch card with a Jan. 3 card. (2) Talbott — reported (ABA Journal/Reuters, Dec. 18) that at a Dec. 17 hearing Judge Reyes said her injunction bars the Pentagon from requiring the plaintiffs to present as their birth sex; Military Times (Dec. 7) reported the government plans to appeal the class ruling. Supreme Court docket unchanged since Dec. 7. (3) AFGE v. OPM — added the Dec. 4 initial case management conference reported on AFGE's lawsuit page; outcome not located. No change: Doe v. Kupor (Clearinghouse copy still ends Dec. 8; no ruling); Goe v. HHS (Dec. 16 conference outcome not public); Shilling; no excepted-service final rule; no OPM or other Federal Register action bearing on part 731 or gender dysphoria since Dec. 16; Orr, VA, Section 1557 unchanged; KFF still dated Nov. 6. No trigger met."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Changes: (1) Congress adjourned Dec. 21 without an FY2027 NDAA; the Speaker is reported as leaving it to the next Congress, while Rogers and Bacon urged a post-Christmas return (reported) — related lane, posture note, key dates and watch card updated. (2) Talbott: Supreme Court docket (copy retrieved Dec. 24) unchanged since the Dec. 7 distribution; Military.com reports the next conference is Jan. 8, the bench trial runs Jan. 4–15, the government moved to exclude Hegseth's statements, and an Army memo orders a named plaintiff back to duty Dec. 28; Navy Times reports Reyes denied a pause of the class ruling (all reported). (3) AFGE v. OPM: Rise Up reports a Nov. 4 stipulation extending the answer deadline, no motion for preliminary relief, and a proposed summary-judgment track with the administrative record due Feb. 2, 2027 (reported; one source's party and rule list conflicts with the complaint). No change in Shilling (Clearinghouse), Doe v. Kupor (Clearinghouse copy still Dec. 13; no hearing or ruling), Goe v. HHS (no ruling; Dec. 16 conference outcome not posted), VA, Section 1557, passports or the KFF tracker (still Nov. 6: 28 / 24 / 18; 54%). Federal Register: no excepted-service final rule (RIN 3206-AO92) and nothing mentioning gender dysphoria since Dec. 16. Updated no-change check lines in place. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version; the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available, so the public site was not updated."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Checked — no bill movement. GovInfo bill status for H.R. 10319 retrieved Dec. 28, still dated Sept. 18: no cosponsors, no Senate companion, no related bills, no subcommittee referral, no hearing, no CBO estimate, one text version. Change: Talbott — on Dec. 26 Judge Reyes denied the government's motion to stay, pending appeal, her injunction as applied at the Dec. 17 hearing (17-page opinion, ECF 209), saying she had not modified it; named plaintiffs begin returning to duty Dec. 28 and reinstatement of separated named plaintiffs must begin by Dec. 31; a government emergency stay motion is pending before a D.C. Circuit panel (all reported). The Supreme Court docket (retrieved Dec. 28) still ends with the Dec. 7 distribution — the petition has not been distributed for the Jan. 8 conference. Military lane, key dates (new Dec. 31 entry) and watch card updated. No change: no return of Congress to pass the NDAA announced as of Dec. 28; Shilling (Clearinghouse summary still current as of Nov. 23); Doe v. Kupor and Goe v. HHS (Clearinghouse copies still dated Dec. 13; no ruling); AFGE v. OPM; no excepted-service final rule (RIN 3206-AO92) and no OPM Federal Register document after Dec. 23; nothing in the Federal Register mentioning gender dysphoria since Dec. 20; VA, Section 1557 and passports unchanged; KFF still dated Nov. 6 (28 / 24 / 18; 54%); no statements on the bill from the tracked organizations. Updated no-change check lines in place. No trigger met. NOTE: GitHub data.json is still the Sept. 15 version; the git push was refused (repository not in this session's authorized set) and Claude in Chrome tools were not available, so the public site was not updated."
     }
   ],
   "overview": {
@@ -439,7 +1662,7 @@
       },
       {
         "label": "Where it stands",
-        "text": "Introduced Sept. 8, 2026 and sent to the House Oversight Committee. No cosponsors and no hearing. It is not law."
+        "text": "Introduced Sept. 8, 2026 and sent to the House Oversight Committee. Sixteen weeks on, no cosponsors, no Senate version and no hearing. It is not law, and it dies when this Congress ends Jan. 3, 2027 — the same day its sponsor leaves the House. Democrats are reported to have won both chambers for the next Congress."
       },
       {
         "label": "If it passed",
@@ -448,20 +1671,44 @@
     ],
     "watchTop": [
       {
-        "title": "EEOC comment deadline",
-        "text": "Public comments on the EEOC's rewrite of the federal complaint process are due Sept. 28.",
-        "page": "workforce"
-      },
-      {
-        "title": "Any movement on the bill",
-        "text": "A cosponsor, a Senate version, or a committee hearing would mean the bill is gaining ground.",
-        "page": "bill"
-      },
-      {
-        "title": "Supreme Court and the military ban",
-        "text": "The Justice Department has asked the Supreme Court to take up the Talbott case before trial.",
+        "title": "Talbott: trial Jan. 4",
+        "text": "Judge Reyes denied the government's stay request Dec. 26; named plaintiffs begin returning to duty Dec. 28, and a D.C. Circuit stay motion is pending (reported). Bench trial Jan. 4–15; Shilling Ninth Circuit argument Jan. 5. No Supreme Court order, and the petition is not yet distributed for the Jan. 8 conference.",
         "page": "courts"
+      },
+      {
+        "title": "FEHB: 2027 plan year Jan. 1",
+        "text": "Doe v. Kupor is fully briefed with no hearing set and no ruling. Unless the court acts, the exclusion carries into the 2027 plan year starting Jan. 1.",
+        "page": "rights"
+      },
+      {
+        "title": "Congress ends Jan. 3",
+        "text": "H.R. 10319 expires Jan. 3 with no cosponsor or hearing. Both chambers adjourned Dec. 21 without an NDAA, and the Speaker was reported as leaving it to the next Congress; no must-pass vehicle carrying similar language is pending.",
+        "page": "bill"
       }
     ]
+  },
+  "rightsHelp": {
+    "title": "If this reaches someone you represent",
+    "items": [
+      {
+        "text": "AFGE's guide to fighting discrimination — the WFP manual on EEO complaints and representation",
+        "label": "PDF",
+        "url": "https://www.afge.org/globalassets/documents/wfp/fighting-discrimination-manual-22.pdf"
+      },
+      {
+        "text": "AFGE model policy on transgender federal employees",
+        "label": "PDF",
+        "url": "https://www.afge.org/globalassets/documents/leaders-and-activists/federal-employees-transgender-model-policy.pdf"
+      },
+      {
+        "text": "Advocates for Trans Equality — know your rights, federal employees",
+        "label": "Guide",
+        "url": "https://transequality.org/resources/know-your-rights-federal-employees"
+      },
+      {
+        "text": "EEO complaints have short filing windows — generally 45 days from the action to contact an EEO counselor. Check the deadline before anything else."
+      }
+    ],
+    "caveat": "This page is a snapshot for internal WFP use, not legal advice. State law changes faster than this page is checked, and the state section links to specialist trackers rather than restating 50 states. Verify against the linked sources before relying on anything here."
   }
 }
